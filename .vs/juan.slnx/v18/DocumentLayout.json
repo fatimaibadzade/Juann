@@ -404,7 +404,7 @@
               "RelativeDocumentMoniker": "juan\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\fatimaeibad\\source\\repos\\juan\\juan\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "juan\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAEkGAAAAAAAAAAAowEwGAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAEYGAAAAAAAAAAAowFgGAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-11T12:08:23.561Z",
               "IsPinned": true,
@@ -420,8 +420,7 @@
               "RelativeToolTip": "juan\\wwwroot\\js\\vendor.js",
               "ViewState": "AgIAAAoAAAAAAAAAAAAowB8AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-12T13:29:14.063Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:29:14.063Z"
             },
             {
               "$type": "Document",
@@ -433,8 +432,7 @@
               "RelativeToolTip": "juan\\wwwroot\\js\\plugins.js",
               "ViewState": "AgIAAEMAAAAAAAAAAAAowFgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-12T13:29:03.362Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:29:03.362Z"
             },
             {
               "$type": "Document",
@@ -446,8 +444,7 @@
               "RelativeToolTip": "juan\\wwwroot\\js\\modernizr-2.8.3.min.js",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-12T13:29:02.582Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:29:02.582Z"
             },
             {
               "$type": "Document",
@@ -459,8 +456,7 @@
               "RelativeToolTip": "juan\\wwwroot\\js\\active.js",
               "ViewState": "AgIAADQBAAAAAAAAAAAowEkBAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-12T13:28:48.696Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:28:48.696Z"
             },
             {
               "$type": "Document",
@@ -472,8 +468,7 @@
               "RelativeToolTip": "juan\\wwwroot\\css\\style.css",
               "ViewState": "AgIAAE0OAAAAAAAAAAAAAF8OAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-12T13:27:40.035Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:27:40.035Z"
             },
             {
               "$type": "Document",
@@ -485,8 +480,7 @@
               "RelativeToolTip": "juan\\wwwroot\\css\\vendor.css",
               "ViewState": "AgIAAA0AAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-12T13:27:40.759Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:27:40.759Z"
             },
             {
               "$type": "Document",
@@ -498,8 +492,7 @@
               "RelativeToolTip": "juan\\wwwroot\\css\\plugins.css",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-12T13:27:35.499Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:27:35.499Z"
             },
             {
               "$type": "Document",
@@ -511,8 +504,7 @@
               "RelativeToolTip": "juan\\Views\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:23:13.163Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:23:13.163Z"
             },
             {
               "$type": "Document",
@@ -524,8 +516,7 @@
               "RelativeToolTip": "juan\\Views\\Shared\\_SearchPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:22:50.335Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:22:50.335Z"
             },
             {
               "$type": "Document",
@@ -537,8 +528,7 @@
               "RelativeToolTip": "juan\\Views\\Shared\\_CategoryPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:22:31.969Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:22:31.969Z"
             },
             {
               "$type": "Document",
@@ -550,8 +540,7 @@
               "RelativeToolTip": "juan\\Views\\Shared\\_ProductCardPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:22:11.702Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:22:11.702Z"
             },
             {
               "$type": "Document",
@@ -563,8 +552,7 @@
               "RelativeToolTip": "juan\\Views\\Shared\\_FooterPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:21:56.043Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:21:56.043Z"
             },
             {
               "$type": "Document",
@@ -576,8 +564,7 @@
               "RelativeToolTip": "juan\\Views\\Shared\\_HeaderPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:21:33.365Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:21:33.365Z"
             },
             {
               "$type": "Document",
@@ -589,8 +576,7 @@
               "RelativeToolTip": "juan\\Views\\Order\\Success.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:21:02.727Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:21:02.727Z"
             },
             {
               "$type": "Document",
@@ -602,8 +588,7 @@
               "RelativeToolTip": "juan\\Views\\Checkout\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:20:40.283Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:20:40.283Z"
             },
             {
               "$type": "Document",
@@ -615,8 +600,7 @@
               "RelativeToolTip": "juan\\Views\\Basket\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:19:46.496Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:19:46.496Z"
             },
             {
               "$type": "Document",
@@ -628,8 +612,7 @@
               "RelativeToolTip": "juan\\Views\\Account\\ConfimEmail.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:18:50.436Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:18:50.436Z"
             },
             {
               "$type": "Document",
@@ -641,8 +624,7 @@
               "RelativeToolTip": "juan\\Views\\Account\\ResetPassword.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:18:27.731Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:18:27.731Z"
             },
             {
               "$type": "Document",
@@ -654,8 +636,7 @@
               "RelativeToolTip": "juan\\Views\\Account\\ForgotPassword.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:17:58.249Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:17:58.249Z"
             },
             {
               "$type": "Document",
@@ -667,8 +648,7 @@
               "RelativeToolTip": "juan\\Views\\Account\\Login.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:16:53.885Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:16:53.885Z"
             },
             {
               "$type": "Document",
@@ -680,8 +660,7 @@
               "RelativeToolTip": "juan\\Views\\Account\\Register.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:17:08.112Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:17:08.112Z"
             },
             {
               "$type": "Document",
@@ -693,8 +672,7 @@
               "RelativeToolTip": "juan\\Views\\Product\\Detail.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:15:42.761Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:15:42.761Z"
             },
             {
               "$type": "Document",
@@ -706,8 +684,7 @@
               "RelativeToolTip": "juan\\Views\\Product\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-12T13:15:29.262Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:15:29.262Z"
             },
             {
               "$type": "Document",
@@ -719,8 +696,7 @@
               "RelativeToolTip": "juan\\Repositories\\Implementations\\OrderRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:13:44.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:13:44.902Z"
             },
             {
               "$type": "Document",
@@ -732,8 +708,7 @@
               "RelativeToolTip": "juan\\Repositories\\Implementations\\CategoryRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:12:55.562Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:12:55.562Z"
             },
             {
               "$type": "Document",
@@ -745,8 +720,7 @@
               "RelativeToolTip": "juan\\Repositories\\Implementations\\ProductRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:12:42.296Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:12:42.296Z"
             },
             {
               "$type": "Document",
@@ -758,8 +732,7 @@
               "RelativeToolTip": "juan\\Repositories\\Interfaces\\IOrderRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:12:28.167Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:12:28.167Z"
             },
             {
               "$type": "Document",
@@ -771,8 +744,7 @@
               "RelativeToolTip": "juan\\Repositories\\Interfaces\\ICategoryRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:12:15.831Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:12:15.831Z"
             },
             {
               "$type": "Document",
@@ -784,8 +756,7 @@
               "RelativeToolTip": "juan\\Repositories\\Interfaces\\IProductrRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:11:46.667Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:11:46.667Z"
             },
             {
               "$type": "Document",
@@ -797,8 +768,7 @@
               "RelativeToolTip": "juan\\Services\\Email\\EmailSettings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:10:23.614Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:10:23.614Z"
             },
             {
               "$type": "Document",
@@ -810,8 +780,7 @@
               "RelativeToolTip": "juan\\Services\\Implementations\\UserService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:09:52.465Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:09:52.465Z"
             },
             {
               "$type": "Document",
@@ -823,8 +792,7 @@
               "RelativeToolTip": "juan\\Services\\Implementations\\SubscriberService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:09:40.161Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:09:40.161Z"
             },
             {
               "$type": "Document",
@@ -836,8 +804,7 @@
               "RelativeToolTip": "juan\\Services\\Implementations\\EmailService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T13:08:47.661Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T13:08:47.661Z"
             },
             {
               "$type": "Document",
@@ -849,8 +816,7 @@
               "RelativeToolTip": "juan\\Services\\Implementations\\BasketService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T12:40:38.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T12:40:38.902Z"
             },
             {
               "$type": "Document",
