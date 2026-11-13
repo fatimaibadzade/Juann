@@ -1,6 +1,11 @@
-﻿namespace juan.Services.Interfaces
+﻿using juan.Models;
+
+namespace juan.Services.Interfaces
 {
-    public class ISubscriberService
+    public interface ISubscriberService
     {
+        Task<string> SubscribeAsync(string email);
+        Task<List<Subscriber>> GetAllAsync();
+        Task<int> CountAsync();
     }
 }

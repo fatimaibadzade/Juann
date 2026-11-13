@@ -1,0 +1,19 @@
+﻿using juan.Models;
+using Microsoft.EntityFrameworkCore;
+using System.Reflection.Emit;
+using YourProjectName.Models;
+
+namespace YourProjectName.Data.SeedData
+{
+    public static class ProductSeedData
+    {
+        public static void Seed(ModelBuilder builder)
+        {
+            builder.Entity<Product>().HasData(
+                new Product { Id = 1, Name = "Leather Mens Slipper", Price = 80m, DiscountPrice = 70m, ImageUrl = "product-1.jpg", CategoryId = 1, StockCount = 25, Description = "Classic leather slipper" },
+                new Product { Id = 2, Name = "Quickiin Mens Shoes", Price = 95m, DiscountPrice = 80m, ImageUrl = "product-2.jpg", CategoryId = 1, StockCount = 15, Description = "Comfortable daily shoes" },
+                new Product { Id = 3, Name = "Rexpo Womens Shoes", Price = 110m, DiscountPrice = 90m, ImageUrl = "product-3.jpg", CategoryId = 2, StockCount = 30, Description = "Elegant womens footwear" }
+            );
+        }
+    }
+}

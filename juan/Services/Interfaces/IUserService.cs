@@ -1,6 +1,10 @@
-﻿namespace juan.Services.Interfaces
+﻿using juan.ViewModels.Admin;
+
+namespace juan.Services.Interfaces
 {
-    public class IUserService
+    public interface IUserService
     {
+        Task<List<UserRowVM>> GetAllAsync();
+        Task<int> CountAsync();
     }
 }
