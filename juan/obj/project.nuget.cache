@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "5zmGM8+5Xrc=",
+  "dgSpecHash": "i1QdZrm/Fic=",
   "success": true,
-  "projectFilePath": "C:\\Users\\fatimaeibad\\source\\repos\\juan\\juan\\juan.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\juan.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Elina\\.nuget\\packages\\microsoft.entityframeworkcore.tools\\11.0.0\\microsoft.entityframeworkcore.tools.11.0.0.nupkg.sha512"
+  ],
   "logs": []
 }
