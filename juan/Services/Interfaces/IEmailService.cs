@@ -2,7 +2,6 @@
 {
     public interface IEmailService
     {
-        bool IsConfigured { get; }
-        Task<bool> SendEmailAsync(string toEmail, string subject, string htmlBody);
+        Task SendEmailAsync(string toEmail, string subject, string htmlBody);
     }
 }

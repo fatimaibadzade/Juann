@@ -7,7 +7,7 @@ namespace juan.Services.Interfaces
         Task<List<Category>> GetAllAsync();
         Task<Category?> GetOneAsync(int id);
         Task CreateAsync(Category category);
-        Task<bool> UpdateAsync(Category category);
-        Task<(bool Success, string Message)> DeleteAsync(int id);
+        Task UpdateAsync(Category category);
+        Task DeleteAsync(int id);
     }
 }

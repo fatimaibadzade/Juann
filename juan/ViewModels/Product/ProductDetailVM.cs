@@ -1,10 +1,8 @@
-﻿using juan.Models;
-
-namespace juan.ViewModels.Product
+﻿namespace juan.ViewModels.Product
 {
     public class ProductDetailVM
     {
-        public juan.Models.Product Product { get; set; }
-        public List<juan.Models.Product> RelatedProducts { get; set; }
+        public Models.Product Product { get; set; } = null!;
+        public List<Models.Product> RelatedProducts { get; set; } = new();
     }
 }
