@@ -1,15 +1,8 @@
-﻿using System.ComponentModel.DataAnnotations;
-
-namespace juan.Models
+﻿namespace juan.Models
 {
     public class Category : BaseEntity
     {
-        [Required]
-        [StringLength(100)]
-        public string Name { get; set; } = string.Empty;
-
-        public DateTime CreatedDate { get; set; }
-
-        public List<Product> Products { get; set; } = new();
+        public string Name { get; set; } = null!;
+        public ICollection<Product> Products { get; set; } = new List<Product>();
     }
 }

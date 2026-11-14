@@ -2,10 +2,11 @@
   "ExpandedNodes": [
     "",
     "\\juan",
+    "\\juan\\bin",
     "\\juan\\Data",
     "\\juan\\Data\\SeedData",
     "\\juan\\wwwroot"
   ],
-  "SelectedNode": "\\juan\\Data\\SeedData\\ProductSeedData.cs",
+  "SelectedNode": "\\juan\\appsettings.json",
   "PreviewInSolutionExplorer": false
 }

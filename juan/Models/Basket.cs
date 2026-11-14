@@ -1,10 +1,12 @@
-﻿namespace juan.Models
+﻿using juan.ViewModels.Basket;
+using Microsoft.AspNetCore.Identity;
+
+namespace juan.Models
 {
-    public class Basket
+    public class Basket : BaseEntity
     {
-        public int Id { get; set; }
-        public string AppUserId { get; set; } = string.Empty;
-        public AppUser AppUser { get; set; } = null!;
-        public List<BasketItem> BasketItems { get; set; } = new();
+        public string UserId { get; set; } = null!;
+        public IdentityUser User { get; set; } = null!;
+        public ICollection<BasketItem> BasketItems { get; set; } = new List<BasketItem>();
     }
 }
