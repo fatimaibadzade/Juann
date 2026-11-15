@@ -1,4 +1,87 @@
-﻿@page
-@model juan.Areas.Admin.Views.Dashboard.indexModel
-@{
-}
+﻿<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+<style>
+    body {
+        overflow-x: hidden;
+        margin: 0;
+    }
+
+    .dashboard-center {
+        min-height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .glow-text {
+        color: #ffffff;
+        text-shadow: 0 0 10px #ff9800, 0 0 20px #ff9800, 0 0 30px #ff9800;
+        font-weight: bold;
+        font-size: 3rem;
+        transition: transform 0.3s ease;
+    }
+
+        .glow-text:hover {
+            transform: scale(1.05);
+        }
+
+    .fancy-subtext {
+        font-size: 1.3rem;
+        color: #ff9800;
+        text-shadow: 0 0 5px #ffcc80;
+        line-height: 1.8;
+    }
+
+    .emoji-sparkle {
+        font-size: 1.5rem;
+        display: inline-block;
+        animation: custom-sparkle 1.5s infinite alternate;
+    }
+
+    @@keyframes custom-sparkle {
+        0% {
+            opacity: 0.5;
+            transform: scale(1);
+        }
+
+        100% {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+    }
+
+    @@media (max-width: 600px) {
+        .glow-text {
+            font-size: 2rem;
+        }
+
+        .fancy-subtext {
+            font-size: 1rem;
+        }
+    }
+</style>
+
+<div class="dashboard-center">
+    <div class="text-center animate__animated animate__fadeIn">
+
+        <h1 class="glow-text mt-4">
+            👟 Juan Admin Panel 👟
+        </h1>
+
+        <p class="fancy-subtext mt-3">
+            <span class="emoji-sparkle">🔥</span>
+            Rule the world of fashion!
+            <span class="emoji-sparkle">🔥</span>
+            <br>
+
+            Manage your shoes, track orders and grow your
+            footwear business like a boss!
+            <br>
+
+            <strong>Walk in style. Lead with confidence.</strong>
+        </p>
+
+    </div>
+</div>

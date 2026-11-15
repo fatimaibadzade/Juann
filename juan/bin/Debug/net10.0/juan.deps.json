@@ -18,7 +18,8 @@
         "runtime": {
           "lib/net10.0/EFCore.Tools.dll": {
             "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018"
+            "fileVersion": "11.0.26.53018",
+            "localPath": "EFCore.Tools.dll"
           }
         }
       }

@@ -1,0 +1,275 @@
+﻿
+<!DOCTYPE html>
+<html lang="en"
+      class="light-style layout-menu-fixed"
+      dir="ltr"
+      data-theme="theme-default"
+      data-assets-path="../assets/"
+      data-template="vertical-menu-template-free">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>Juan Admin Panel</title>
+
+    <meta name="description" content="Juan Admin Panel" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet" />
+
+    <link rel="stylesheet" href="~/css/vendor.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/plugins.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+        }
+
+        #layout-menu {
+            background-color: #171717 !important;
+        }
+
+        .app-brand-text {
+            color: #ff9800 !important;
+        }
+
+        .menu-link {
+            background-color: #222222;
+            border-radius: 8px;
+            padding: 10px 12px;
+            margin-bottom: 6px;
+            display: block;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border-left: 3px solid transparent;
+        }
+
+            .menu-link:hover {
+                background-color: #333333;
+                border-left: 3px solid #ff9800;
+                transform: translateX(3px);
+            }
+
+            .menu-link div {
+                color: #ffffff !important;
+                font-weight: 500;
+                transition: color 0.3s ease;
+            }
+
+            .menu-link:hover div {
+                color: #ff9800 !important;
+            }
+
+        .menu-sub .menu-link {
+            background-color: #292929;
+            margin-left: 10px;
+        }
+
+            .menu-sub .menu-link:hover {
+                background-color: #3a3a3a;
+            }
+
+        .menu-item.active > .menu-link {
+            background-color: #ff9800 !important;
+        }
+
+            .menu-item.active > .menu-link div {
+                color: #ffffff !important;
+            }
+
+        .layout-page {
+            background-color: #f4f4f4;
+        }
+
+        .content-footer {
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="layout-wrapper layout-content-navbar">
+
+        <div class="layout-container">
+
+            <!-- SIDEBAR -->
+            <aside id="layout-menu"
+                   class="layout-menu menu-vertical menu bg-menu-theme">
+
+                <div class="app-brand demo">
+
+                    <a asp-controller="Home"
+                       asp-action="Index"
+                       class="app-brand-link">
+
+                        <span class="app-brand-logo demo">
+                            <i class="bx bx-shoe"
+                               style="font-size: 30px; color: #ff9800;"></i>
+                        </span>
+
+                        <span class="app-brand-text demo menu-text fw-bolder ms-2">
+                            Juan
+                        </span>
+
+                    </a>
+
+                    <a href="javascript:void(0);"
+                       class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
+
+                        <i class="bx bx-chevron-left bx-sm align-middle"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="menu-inner-shadow"></div>
+
+                <ul class="menu-inner py-1">
+
+                    <!-- DASHBOARD -->
+                    <li class="menu-item">
+                        <a asp-controller="Dashboard" asp-action="Index" class="menu-link">
+                            <div data-i18n="Dashboard">Dashboard</div>
+                        </a>
+                    </li>
+
+                    <!-- SHOP PAGE -->
+                    <li class="menu-item has-sub">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle">
+                            <div data-i18n="Shop">Shop Page</div>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a asp-controller="Category" asp-action="Index" class="menu-link">
+                                    <div data-i18n="Category">Category</div>
+                                </a>
+                                <a asp-controller="Product" asp-action="Index" class="menu-link">
+                                    <div data-i18n="Product">Product</div>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- USER PAGE -->
+                    <li class="menu-item">
+
+                        <a href="javascript:void(0);"
+                           class="menu-link menu-toggle">
+
+                            <div data-i18n="User">
+                                <i class="bx bx-user me-2"></i>
+                                User Page
+                            </div>
+
+                        </a>
+
+                        <ul class="menu-sub">
+
+                            <li class="menu-item">
+
+                                <a asp-controller="User"
+                                   asp-action="Index"
+                                   class="menu-link">
+
+                                    <div data-i18n="User">
+                                        User
+                                    </div>
+
+                                </a>
+
+                            </li>
+
+                            <li class="menu-item">
+
+                                <a asp-controller="Subscriber"
+                                   asp-action="Index"
+                                   class="menu-link">
+
+                                    <div data-i18n="Subscriber">
+                                        Subscriber
+                                    </div>
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <!-- ORDER PAGE -->
+                    <li class="menu-item">
+
+                        <a href="javascript:void(0);"
+                           class="menu-link menu-toggle">
+
+                            <div data-i18n="Order">
+                                <i class="bx bx-cart me-2"></i>
+                                Order Page
+                            </div>
+
+                        </a>
+
+                        <ul class="menu-sub">
+
+                            <li class="menu-item">
+
+                                <a asp-controller="Order"
+                                   asp-action="Index"
+                                   class="menu-link">
+
+                                    <div data-i18n="Order">
+                                        Order
+                                    </div>
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                </ul>
+
+            </aside>
+            <!-- / SIDEBAR -->
+            <!-- PAGE CONTENT -->
+            <div class="layout-page">
+
+                @RenderBody()
+
+                <footer class="content-footer footer bg-footer-theme">
+                    <div class="container-xxl d-flex flex-wrap justify-content-between py-2">
+                        <div class="mb-2 mb-md-0">
+                            © Juan Admin Panel
+                        </div>
+                    </div>
+                </footer>
+
+            </div>
+            <!-- / PAGE CONTENT -->
+
+        </div>
+
+        <div class="layout-overlay layout-menu-toggle"></div>
+
+    </div>
+
+
+    <!-- SCRIPTS -->
+    <script src="~/js/vendor.js" asp-append-version="true"></script>
+    <script src="~/js/plugins.js" asp-append-version="true"></script>
+    <script src="~/js/active.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

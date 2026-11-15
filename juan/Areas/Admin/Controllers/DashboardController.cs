@@ -1,6 +1,10 @@
-﻿namespace juan.Areas.Admin.Controllers
+﻿using Microsoft.AspNetCore.Mvc;
+
+[Area("Admin")]
+public class DashboardController : Controller
 {
-    public class DashboardController
+    public IActionResult Index()
     {
+        return View();
     }
 }
