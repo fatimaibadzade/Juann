@@ -1,10 +1,6 @@
-﻿using juan.Models;
-
-namespace juan.Services.Interfaces
+﻿namespace juan.Services.Interfaces
 {
-    public interface ISubscriberService
+    public class ISubscriberService
     {
-        Task<List<Subscriber>> GetAllAsync();
-        Task<bool> SubscribeAsync(string email);
     }
 }

@@ -1,7 +1,6 @@
 ﻿namespace juan.Services.Interfaces
 {
-    public interface IEmailService
+    public class IEmailService
     {
-        Task SendEmailAsync(string toEmail, string subject, string htmlBody);
     }
 }

@@ -1,10 +1,6 @@
-﻿using Microsoft.AspNetCore.Identity;
-
-namespace juan.Services.Interfaces
+﻿namespace juan.Services.Interfaces
 {
-    public interface IUserService
+    public class IUserService
     {
-        Task<List<(IdentityUser User, IList<string> Roles)>> GetAllUsersWithRolesAsync();
-        Task ToggleAdminRoleAsync(string userId);
     }
 }

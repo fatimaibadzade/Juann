@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace juan.Areas.Admin.Views.Dashboard
 {
-    public class IndexModel : PageModel
+    public class indexModel : PageModel
     {
         public void OnGet()
         {

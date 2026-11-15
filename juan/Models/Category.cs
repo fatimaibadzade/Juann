@@ -1,8 +1,6 @@
 ﻿namespace juan.Models
 {
-    public class Category : BaseEntity
+    public class Category
     {
-        public string Name { get; set; } = null!;
-        public ICollection<Product> Products { get; set; } = new List<Product>();
     }
 }
