@@ -1,0 +1,92 @@
+﻿@model juan.ViewModels.CartViewModel
+@{
+    ViewData["Title"] = "Səbət";
+}
+
+<main class="cart-page">
+    <div class="container">
+        <section data-cart-page aria-labelledby="cart-title">
+            <header class="cart-page-header">
+                <a class="cart-back" asp-controller="Shop" asp-action="Index">
+                    <i class="fa fa-angle-left" aria-hidden="true"></i> Mağazaya qayıt
+                </a>
+                <div class="cart-heading">
+                    <h1 id="cart-title" tabindex="-1">Alış-veriş səbəti</h1>
+                    <span class="cart-count">@Model.Quantity məhsul</span>
+                </div>
+            </header>
+
+            @if (Model.Lines.Count == 0)
+            {
+                <div class="cart-empty">
+                    <span class="cart-empty-icon" aria-hidden="true"><i class="ion-bag"></i></span>
+                    <h2>Səbətiniz boşdur</h2>
+                    <a class="cart-shop-button" asp-controller="Shop" asp-action="Index">
+                        Məhsullara bax <i class="fa fa-angle-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            }
+            else
+            {
+                <div class="cart-grid">
+                    <ul class="cart-items" aria-label="Səbətdəki məhsullar">
+                        @foreach (var line in Model.Lines)
+                        {
+                            <li class="cart-item" data-cart-line="@line.ProductId-@line.VariantId">
+                                <a class="cart-item-media" asp-controller="Home" asp-action="Detail" asp-route-id="@line.ProductId" aria-label="@line.Name">
+                                    <img src="@Url.Content(line.ImageUrl)" alt="" />
+                                </a>
+                                <div class="cart-item-info">
+                                    <h2><a asp-controller="Home" asp-action="Detail" asp-route-id="@line.ProductId">@line.Name</a></h2>
+                                    @if (line.VariantLabel is not null)
+                                    {
+                                        <p>@line.VariantLabel</p>
+                                    }
+                                    <p>Vahid qiyməti <span>$@line.UnitPrice.ToString("0.00")</span></p>
+                                    @if (line.ExceedsStock)
+                                    {
+                                        <p class="cart-stock-warning">Mövcud stok: @line.Stock</p>
+                                    }
+                                </div>
+                                <div class="cart-item-quantity">
+                                    <span class="cart-field-label">Miqdar</span>
+                                    <form asp-controller="Cart" asp-action="Decrease" method="post" class="cart-quantity" data-cart-update>
+                                        <input type="hidden" name="productId" value="@line.ProductId" />
+                                        <input type="hidden" name="variantId" value="@line.VariantId" />
+                                        <button type="submit" disabled="@(line.Quantity <= 1)" aria-label="@line.Name miqdarını azalt" data-cart-control="decrease">−</button>
+                                        <span>@line.Quantity</span>
+                                        <button type="submit" asp-controller="Cart" asp-action="Increase" disabled="@(!line.CanIncrease)"
+                                                aria-label="@line.Name miqdarını artır" data-cart-control="increase">
+                                            +
+                                        </button>
+                                    </form>
+                                </div>
+                                <div class="cart-item-total">
+                                    <span class="cart-field-label">Sətir cəmi</span>
+                                    <strong>$@line.Total.ToString("0.00")</strong>
+                                    <form asp-controller="Cart" asp-action="Remove" method="post" data-cart-update>
+                                        <input type="hidden" name="productId" value="@line.ProductId" />
+                                        <input type="hidden" name="variantId" value="@line.VariantId" />
+                                        <button type="submit" class="cart-remove" aria-label="@line.Name səbətdən sil" data-cart-control="remove">
+                                            <i class="fa fa-trash-o" aria-hidden="true"></i> Sil
+                                        </button>
+                                    </form>
+                                </div>
+                            </li>
+                        }
+                    </ul>
+                    <aside class="cart-summary" aria-labelledby="cart-summary-title">
+                        <h2 id="cart-summary-title">Səbətin yekunu</h2>
+                        <dl>
+                            <div><dt>Məhsul sayı</dt><dd>@Model.Quantity</dd></div>
+                            <div class="cart-grand-total"><dt>Ümumi məbləğ</dt><dd aria-live="polite">$@Model.Total.ToString("0.00")</dd></div>
+                        </dl>
+                        <a class="cart-shop-button" asp-controller="Shop" asp-action="Index">
+                            Alış-verişə davam et <i class="fa fa-angle-right" aria-hidden="true"></i>
+                        </a>
+                    </aside>
+                </div>
+            }
+        </section>
+    </div>
+</main>

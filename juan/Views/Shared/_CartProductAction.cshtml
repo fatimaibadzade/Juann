@@ -1,0 +1,19 @@
+@model Product
+
+@if (Model.Variants.Count > 0)
+{
+    <a class="cart-product-button" asp-area="" asp-controller="Home" asp-action="Detail" asp-route-id="@Model.Id"
+       title="Ölçü və rəng seçin" aria-label="@Model.Name üçün ölçü və rəng seçin">
+        <i class="ion-bag" aria-hidden="true"></i>
+    </a>
+}
+else
+{
+    <form class="cart-product-form" asp-area="" asp-controller="Cart" asp-action="Add" method="post">
+        <input type="hidden" name="productId" value="@Model.Id" />
+        <input type="hidden" name="quantity" value="1" />
+        <button class="cart-product-button" type="submit" title="Səbətə əlavə et" aria-label="@Model.Name səbətə əlavə et">
+            <i class="ion-bag" aria-hidden="true"></i>
+        </button>
+    </form>
+}

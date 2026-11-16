@@ -1,0 +1,441 @@
+@model juan.ViewModels.ShopCatalogViewModel
+@using System.Globalization
+@using Microsoft.AspNetCore.Mvc.ModelBinding
+@using Microsoft.AspNetCore.WebUtilities
+@using Microsoft.Extensions.Primitives
+@{
+    ViewData["Title"] = "Shop Grid Left Sidebar";
+
+    string CatalogUrl(int? selectedPage = null, string? selectedView = null, string? selectedSort = null, bool clearFilters = false)
+    {
+        var query = new List<KeyValuePair<string, StringValues>>();
+        void Add(string key, string? value)
+        {
+            if (!string.IsNullOrWhiteSpace(value)) query.Add(new KeyValuePair<string, StringValues>(key, new StringValues(value)));
+        }
+
+        if (!clearFilters)
+        {
+            foreach (var categoryId in Model.SelectedCategoryIds)
+                query.Add(new KeyValuePair<string, StringValues>("categoryIds", new StringValues(categoryId.ToString())));
+            foreach (var color in Model.SelectedColors)
+                query.Add(new KeyValuePair<string, StringValues>("colors", new StringValues(color)));
+            foreach (var size in Model.SelectedSizes)
+                query.Add(new KeyValuePair<string, StringValues>("sizes", new StringValues(size)));
+            Add("search", Model.Search);
+            Add("minPrice", Model.MinPrice?.ToString(System.Globalization.CultureInfo.InvariantCulture));
+            Add("maxPrice", Model.MaxPrice?.ToString(System.Globalization.CultureInfo.InvariantCulture));
+        }
+
+        Add("sortBy", selectedSort ?? Model.SortBy);
+        Add("view", selectedView ?? Model.ViewMode);
+        Add("page", (selectedPage ?? Model.Page).ToString());
+        return QueryHelpers.AddQueryString("/Shop", query);
+    }
+
+    var rangeMin = Model.CatalogMinPrice;
+    var rangeMax = Model.CatalogMaxPrice;
+    var minIsActive = Model.MinPrice.HasValue;
+    var maxIsActive = Model.MaxPrice.HasValue;
+    var searchIsActive = !string.IsNullOrWhiteSpace(Model.Search);
+    var sidebarBanner = Url.Content("~/img/banner/banner_left.jpg");
+    string PriceValue(decimal? price) => price?.ToString(CultureInfo.InvariantCulture) ?? "";
+}
+
+<link href="~/css/shop.css" rel="stylesheet" asp-append-version="true" />
+
+<main class="shop-catalog-page">
+    <div class="breadcrumb-area bg-img" data-bg="/img/banner/banner-1.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="breadcrumb-wrap text-center">
+                        <nav aria-label="breadcrumb">
+                            <h1 class="breadcrumb-title">Shop</h1>
+                            <ul class="breadcrumb">
+                                <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">Shop Grid Left Sidebar</li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="shop-main-wrapper section-padding">
+        <div class="container">
+            <div class="row">
+                <aside class="col-lg-3 shop-sidebar" aria-label="Shop filters">
+                    <details id="shop-filter-panel" open>
+                        <summary>Shop filters</summary>
+                        <form asp-controller="Shop" asp-action="Index" method="get" id="shop-filters">
+                            @if (searchIsActive)
+                            {
+                                <input type="hidden" name="search" value="@Model.Search" />
+                            }
+                            <input type="hidden" name="sortBy" value="@Model.SortBy" />
+                            <input type="hidden" name="view" value="@Model.ViewMode" />
+                            <input type="hidden" name="page" value="1" />
+
+                            <section class="shop-filter-block">
+                                <h3 class="shop-filter-title">Categories</h3>
+                                @if (Model.Categories.Count == 0)
+                                {
+                                    <p class="shop-filter-empty">Kateqoriya yoxdur.</p>
+                                }
+                                else
+                                {
+                                    <ul class="shop-filter-list">
+                                        @foreach (var category in Model.Categories)
+                                        {
+                                            <li>
+                                                <label class="shop-filter-choice">
+                                                    <input type="checkbox" name="categoryIds" value="@category.Id" checked="@(Model.SelectedCategoryIds.Contains(category.Id))" />
+                                                    <span>@category.Name</span>
+                                                    <small>(@category.ProductCount)</small>
+                                                </label>
+                                            </li>
+                                        }
+                                    </ul>
+                                }
+                            </section>
+
+                            <section class="shop-filter-block shop-price-filter">
+                                <h3 class="shop-filter-title">Filter By Price</h3>
+                                @if (Model.HasCatalogProducts)
+                                {
+                                    <div id="shop-price-slider" class="shop-price-slider"
+                                         data-min="@PriceValue(rangeMin)" data-max="@PriceValue(rangeMax)"></div>
+                                    <div class="shop-range-values">
+                                        <label for="shop-min-price">Min ($)</label>
+                                        <label for="shop-max-price">Max ($)</label>
+                                        <input id="shop-min-price" class="form-control" type="number" step="0.01"
+                                               name="minPrice" value="@PriceValue(Model.MinPrice)" placeholder="@PriceValue(rangeMin)" />
+                                        <input id="shop-max-price" class="form-control" type="number" step="0.01"
+                                               name="maxPrice" value="@PriceValue(Model.MaxPrice)" placeholder="@PriceValue(rangeMax)" />
+                                    </div>
+                                }
+                                else
+                                {
+                                    <p class="shop-filter-empty">Qiymət aralığı üçün məhsul yoxdur.</p>
+                                }
+                            </section>
+
+                            <details class="shop-filter-block" open="@(Model.SelectedColors.Count > 0 ? "open" : null)">
+                                <summary class="shop-filter-title">Color</summary>
+                                @if (Model.Colors.Count == 0)
+                                {
+                                    <p class="shop-filter-empty">Məhsul rəng variantı məlumatı mövcud deyil.</p>
+                                }
+                                else
+                                {
+                                    <ul class="shop-filter-list">
+                                        @foreach (var color in Model.Colors)
+                                        {
+                                            <li>
+                                                <label class="shop-filter-choice">
+                                                    <input type="checkbox" name="colors" value="@color.Value" checked="@(Model.SelectedColors.Contains(color.Value, StringComparer.OrdinalIgnoreCase))" />
+                                                    <span>@color.Value</span>
+                                                    <small>(@color.ProductCount)</small>
+                                                </label>
+                                            </li>
+                                        }
+                                    </ul>
+                                }
+                            </details>
+
+                            <details class="shop-filter-block" open="@(Model.SelectedSizes.Count > 0 ? "open" : null)">
+                                <summary class="shop-filter-title">Size</summary>
+                                @if (Model.Sizes.Count == 0)
+                                {
+                                    <p class="shop-filter-empty">Məhsul ölçü variantı məlumatı mövcud deyil.</p>
+                                }
+                                else
+                                {
+                                    <ul class="shop-filter-list">
+                                        @foreach (var size in Model.Sizes)
+                                        {
+                                            <li>
+                                                <label class="shop-filter-choice">
+                                                    <input type="checkbox" name="sizes" value="@size.Value" checked="@(Model.SelectedSizes.Contains(size.Value, StringComparer.OrdinalIgnoreCase))" />
+                                                    <span>@size.Value</span>
+                                                    <small>(@size.ProductCount)</small>
+                                                </label>
+                                            </li>
+                                        }
+                                    </ul>
+                                }
+                            </details>
+
+                            <button class="btn btn-default shop-filter-submit" type="submit">Filter</button>
+
+                            <a class="shop-sidebar-banner" href="@Url.Action("Index", "Shop")" aria-label="Bütün məhsullara bax">
+                                <img src="@sidebarBanner" alt="Juan shoes collection" loading="lazy" />
+                            </a>
+                        </form>
+                    </details>
+                </aside>
+
+                <section class="col-lg-9" aria-label="Products">
+                    <div class="shop-top-bar">
+                        <div class="row align-items-center">
+                            <div class="col-12 col-md-4">
+                                <div class="top-bar-left">
+                                    <div class="product-view-mode" aria-label="Product view">
+                                        <a class="@(Model.ViewMode == "grid" ? "active" : "")" href="@CatalogUrl(selectedView: "grid")" aria-label="Grid view" aria-current="@(Model.ViewMode == "grid" ? "true" : null)"><i class="fa fa-th"></i></a>
+                                        <a class="@(Model.ViewMode == "list" ? "active" : "")" href="@CatalogUrl(selectedView: "list")" aria-label="List view" aria-current="@(Model.ViewMode == "list" ? "true" : null)"><i class="fa fa-th-list"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-8">
+                                <form asp-controller="Shop" asp-action="Index" method="get" class="shop-sort-form">
+                                    @if (searchIsActive)
+                                    {
+                                        <input type="hidden" name="search" value="@Model.Search" />
+                                    }
+                                    @foreach (var categoryId in Model.SelectedCategoryIds)
+                                    {
+                                        <input type="hidden" name="categoryIds" value="@categoryId" />
+                                    }
+                                    @foreach (var color in Model.SelectedColors)
+                                    {
+                                        <input type="hidden" name="colors" value="@color" />
+                                    }
+                                    @foreach (var size in Model.SelectedSizes)
+                                    {
+                                        <input type="hidden" name="sizes" value="@size" />
+                                    }
+                                    @if (Model.MinPrice.HasValue)
+                                    {
+                                        <input type="hidden" name="minPrice" value="@Model.MinPrice.Value.ToString(System.Globalization.CultureInfo.InvariantCulture)" />
+                                    }
+                                    @if (Model.MaxPrice.HasValue)
+                                    {
+                                        <input type="hidden" name="maxPrice" value="@Model.MaxPrice.Value.ToString(System.Globalization.CultureInfo.InvariantCulture)" />
+                                    }
+                                    <input type="hidden" name="view" value="@Model.ViewMode" />
+                                    <input type="hidden" name="page" value="1" />
+                                    <label for="shop-sort">Sort By</label>
+                                    <select id="shop-sort" name="sortBy" class="form-control" onchange="this.form.submit()">
+                                        <option value="default" selected="@(Model.SortBy == "default")">Default</option>
+                                        <option value="price-asc" selected="@(Model.SortBy == "price-asc")">Price: Low to High</option>
+                                        <option value="price-desc" selected="@(Model.SortBy == "price-desc")">Price: High to Low</option>
+                                        <option value="name-asc" selected="@(Model.SortBy == "name-asc")">Name: A–Z</option>
+                                        <option value="name-desc" selected="@(Model.SortBy == "name-desc")">Name: Z–A</option>
+                                        <option value="newest" selected="@(Model.SortBy == "newest")">Newest</option>
+                                    </select>
+                                    <p class="product-amount">Showing @Model.FirstItem–@Model.LastItem of @Model.TotalItems results</p>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    @if (ViewData.ModelState.GetFieldValidationState("minPrice") == ModelValidationState.Invalid ||
+                                        ViewData.ModelState.GetFieldValidationState("maxPrice") == ModelValidationState.Invalid)
+                    {
+                        <div class="alert alert-danger" role="alert">Qiymət üçün düzgün ədəd daxil edin.</div>
+                    }
+
+                    @if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+                    {
+                        <div class="alert alert-danger" role="alert">@Model.ErrorMessage</div>
+                    }
+
+                    @if (searchIsActive || Model.SelectedCategoryIds.Count > 0 || Model.SelectedColors.Count > 0 || Model.SelectedSizes.Count > 0 || minIsActive || maxIsActive)
+                    {
+                        <div class="shop-active-filters">
+                            <strong>Active filters:</strong>
+                            @if (searchIsActive)
+                            {
+                                <span class="shop-filter-chip">Search: "@Model.Search"</span>
+                            }
+                            @foreach (var category in Model.Categories.Where(category => Model.SelectedCategoryIds.Contains(category.Id)))
+                            {
+                                <span class="shop-filter-chip">@category.Name</span>
+                            }
+                            @foreach (var color in Model.SelectedColors)
+                            {
+                                <span class="shop-filter-chip">Color: @color</span>
+                            }
+                            @foreach (var size in Model.SelectedSizes)
+                            {
+                                <span class="shop-filter-chip">Size: @size</span>
+                            }
+                            @if (minIsActive || maxIsActive)
+                            {
+                                <span class="shop-filter-chip">$@(Model.MinPrice ?? Model.CatalogMinPrice) – $@(Model.MaxPrice ?? Model.CatalogMaxPrice)</span>
+                            }
+                            <a href="@CatalogUrl(selectedPage: 1, clearFilters: true)">Clear filters</a>
+                        </div>
+                    }
+
+                    @if (Model.Products.Count == 0)
+                    {
+                        <div class="shop-empty-state">
+                            <i class="fa fa-search" aria-hidden="true"></i>
+                            <h2>Nəticə tapılmadı</h2>
+                            <p>Seçilmiş filtrlərə uyğun məhsul yoxdur. Filtrləri dəyişin və ya sıfırlayın.</p>
+                            <a class="btn btn-default" href="@CatalogUrl(selectedPage: 1, clearFilters: true)">Clear filters</a>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="shop-product-wrap row @(Model.ViewMode)-view">
+                            @foreach (var product in Model.Products)
+                            {
+                                <div class="col-12 col-sm-6 col-lg-4 shop-product-column">
+                                    <article class="product-item shop-product-card mb-4">
+                                        <div class="product-thumb shop-product-media">
+                                            <a asp-controller="Home" asp-action="Detail" asp-route-id="@product.Id">
+                                                <img src="@Url.Content(product.ImageUrl)" alt="@product.Name" loading="lazy" />
+                                            </a>
+                                        </div>
+                                        <div class="product-content shop-product-content">
+                                            <h2 class="product-name"><a asp-controller="Home" asp-action="Detail" asp-route-id="@product.Id">@product.Name</a></h2>
+                                            <div class="price-box"><span class="price-regular">$@product.Price.ToString("0.00")</span></div>
+                                            <div class="shop-product-actions">
+                                                <partial name="_CartProductAction" model="product" />
+                                            </div>
+                                        </div>
+                                    </article>
+
+                                    <article class="product-list-item shop-product-list mb-4">
+                                        <div class="product-thumb shop-list-media">
+                                            <a asp-controller="Home" asp-action="Detail" asp-route-id="@product.Id">
+                                                <img src="@Url.Content(product.ImageUrl)" alt="@product.Name" loading="lazy" />
+                                            </a>
+                                        </div>
+                                        <div class="product-content-list shop-list-content">
+                                            <h2 class="product-name"><a asp-controller="Home" asp-action="Detail" asp-route-id="@product.Id">@product.Name</a></h2>
+                                            <div class="price-box"><span class="price-regular">$@product.Price.ToString("0.00")</span></div>
+                                            <p>@product.Description</p>
+                                            <partial name="_CartProductAction" model="product" />
+                                        </div>
+                                    </article>
+                                </div>
+                            }
+                        </div>
+
+                        @if (Model.TotalItems > 0)
+                        {
+                            <nav class="paginatoin-area mt-4" aria-label="Product pages">
+                                <ul class="pagination-box text-center mb-0">
+                                    <li>
+                                        @if (Model.Page == 1)
+                                        {
+                                            <span class="shop-page-disabled" aria-disabled="true">&lsaquo;</span>
+                                        }
+                                        else
+                                        {
+
+                                            <a href="@CatalogUrl(Model.Page - 1)" aria-label="Previous page">&lsaquo;</a>
+                                        }
+                                    </li>
+                                    @foreach (var pageNumber in Model.PageNumbers)
+                                    {
+                                        if (pageNumber.HasValue)
+                                        {
+                                            <li class="@(pageNumber.Value == Model.Page ? "active" : "")">
+                                                <a href="@CatalogUrl(pageNumber.Value)" aria-current="@(pageNumber.Value == Model.Page ? "page" : null)">@pageNumber.Value</a>
+                                            </li>
+                                        }
+                                        else
+                                        {
+                                            <li><span class="shop-page-ellipsis">…</span></li>
+                                        }
+                                    }
+                                    <li>
+                                        @if (Model.Page == Model.TotalPages)
+                                        {
+                                            <span class="shop-page-disabled" aria-disabled="true">&rsaquo;</span>
+                                        }
+                                        else
+                                        {
+
+                                            <a href="@CatalogUrl(Model.Page + 1)" aria-label="Next page">&rsaquo;</a>
+                                        }
+                                    </li>
+                                </ul>
+                            </nav>
+                        }
+                    }
+                </section>
+            </div>
+        </div>
+    </section>
+</main>
+
+@section Scripts {
+    <script>
+        (() => {
+            const panel = document.getElementById('shop-filter-panel');
+            const desktop = window.matchMedia('(min-width: 992px)');
+            const updatePanel = () => { panel.open = desktop.matches; };
+            updatePanel();
+            desktop.addEventListener('change', updatePanel);
+
+            const slider = document.getElementById('shop-price-slider');
+            if (!slider) return;
+
+            const minimum = document.getElementById('shop-min-price');
+            const maximum = document.getElementById('shop-max-price');
+            const min = Number(slider.dataset.min);
+            const max = Number(slider.dataset.max);
+            if (min === max) return;
+
+            const range = $(slider);
+            const clamp = value => Math.min(max, Math.max(min, value));
+            const values = () => [
+                clamp(minimum.value === '' ? min : minimum.valueAsNumber),
+                clamp(maximum.value === '' ? max : maximum.valueAsNumber)
+            ].sort((left, right) => left - right);
+
+            const fields = [minimum, maximum];
+            const setFields = prices => {
+                fields.forEach((field, index) => { field.value = prices[index]; });
+                updateHandles(prices);
+            };
+            range.slider({
+                range: true,
+                min,
+                max,
+                step: 0.01,
+                values: values(),
+                slide: (_, ui) => setFields(ui.values)
+            });
+            const handles = range.find('.ui-slider-handle').get();
+            const updateHandles = prices => handles.forEach((handle, index) => {
+                handle.setAttribute('aria-valuemin', index === 0 ? min : prices[0]);
+                handle.setAttribute('aria-valuemax', index === 0 ? prices[1] : max);
+                handle.setAttribute('aria-valuenow', prices[index]);
+            });
+            handles.forEach((handle, index) => {
+                handle.setAttribute('role', 'slider');
+                handle.setAttribute('aria-label', index === 0 ? 'Minimum price' : 'Maximum price');
+                handle.addEventListener('pointerdown', event => {
+                    if (event.pointerType === 'mouse') return;
+                    event.preventDefault();
+                    handle.setPointerCapture(event.pointerId);
+                });
+                handle.addEventListener('pointermove', event => {
+                    if (!handle.hasPointerCapture(event.pointerId)) return;
+                    const bounds = slider.getBoundingClientRect();
+                    const price = clamp(min + (event.clientX - bounds.left) / bounds.width * (max - min));
+                    const prices = range.slider('values');
+                    const limit = prices[1 - index];
+                    range.slider('values', index, index === 0 ? Math.min(price, limit) : Math.max(price, limit));
+                    setFields(range.slider('values'));
+                });
+            });
+            const updateSlider = () => {
+                const prices = values();
+                range.slider('values', prices);
+                updateHandles(prices);
+            };
+            updateSlider();
+            minimum.addEventListener('change', updateSlider);
+            maximum.addEventListener('change', updateSlider);
+        })();
+    </script>
+}

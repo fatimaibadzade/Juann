@@ -1,0 +1,6 @@
+<div data-cart-feedback aria-live="polite">
+    @if (TempData["CartError"] is string cartError)
+    {
+        <div class="alert alert-danger container mt-3" role="alert">@cartError</div>
+    }
+</div>

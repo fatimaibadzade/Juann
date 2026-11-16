@@ -1,0 +1,61 @@
+@model juan.ViewModels.CartViewModel
+<div class="offcanvas-minicart-wrapper">
+    <div class="minicart-inner">
+        <div class="offcanvas-overlay"></div>
+        <div class="minicart-inner-content">
+            <button type="button" class="minicart-close" aria-label="Səbəti bağla">
+                <i class="ion-android-close" aria-hidden="true"></i>
+            </button>
+            <div class="minicart-content-box" data-cart-mini>
+                @if (Model.Lines.Count == 0)
+                {
+                    <p>Səbətiniz boşdur.</p>
+                }
+                else
+                {
+                    <div class="minicart-item-wrapper">
+                        <ul>
+                            @foreach (var line in Model.Lines)
+                            {
+                                <li class="minicart-item">
+                                    <div class="minicart-thumb">
+                                        <a asp-area="" asp-controller="Home" asp-action="Detail" asp-route-id="@line.ProductId">
+                                            <img src="@Url.Content(line.ImageUrl)" alt="@line.Name" />
+                                        </a>
+                                    </div>
+                                    <div class="minicart-content">
+                                        <h3 class="product-name">
+                                            <a asp-area="" asp-controller="Home" asp-action="Detail" asp-route-id="@line.ProductId">@line.Name</a>
+                                        </h3>
+                                        @if (line.VariantLabel is not null)
+                                        {
+                                            <p>@line.VariantLabel</p>
+                                        }
+                                        <p>@line.Quantity × $@line.UnitPrice.ToString("0.00") = $@line.Total.ToString("0.00")</p>
+                                        @if (line.ExceedsStock)
+                                        {
+                                            <p class="text-danger">Miqdar mövcud stoku aşır.</p>
+                                        }
+                                    </div>
+                                    <form asp-area="" asp-controller="Cart" asp-action="Remove" method="post" data-cart-update>
+                                        <input type="hidden" name="productId" value="@line.ProductId" />
+                                        <input type="hidden" name="variantId" value="@line.VariantId" />
+                                        <button class="minicart-remove" type="submit" aria-label="@line.Name səbətdən sil">
+                                            <i class="ion-android-close" aria-hidden="true"></i>
+                                        </button>
+                                    </form>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+                    <div class="minicart-pricing-box">
+                        <ul><li class="total"><span>Cəm</span><strong>$@Model.Total.ToString("0.00")</strong></li></ul>
+                    </div>
+                }
+                <div class="minicart-button">
+                    <a asp-area="" asp-controller="Cart" asp-action="Index"><i class="fa fa-shopping-cart" aria-hidden="true"></i> Səbətə bax</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

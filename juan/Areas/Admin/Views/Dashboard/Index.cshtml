@@ -1,87 +1,64 @@
-﻿<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+﻿@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Dashboard";
+}
 
-<style>
-    body {
-        overflow-x: hidden;
-        margin: 0;
-    }
+<div class="d-sm-flex align-items-center justify-content-between mb-4">
+    <h1 class="h3 mb-0 text-gray-800">Dashboard</h1>
+    <a asp-area="Admin" asp-controller="Product" asp-action="Create" class="btn btn-sm btn-primary shadow-sm">
+        <i class="fas fa-plus fa-sm text-white-50"></i> Add New Product
+    </a>
+</div>
 
-    .dashboard-center {
-        min-height: 80vh;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-        padding: 20px;
-    }
+<div class="row">
+    <!-- Всего товаров -->
+    <div class="col-xl-4 col-md-6 mb-4">
+        <div class="card border-left-primary shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">Total Products</div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">@ViewBag.TotalProducts</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-box fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    .glow-text {
-        color: #ffffff;
-        text-shadow: 0 0 10px #ff9800, 0 0 20px #ff9800, 0 0 30px #ff9800;
-        font-weight: bold;
-        font-size: 3rem;
-        transition: transform 0.3s ease;
-    }
+    <!-- Общая стоимость всех товаров -->
+    <div class="col-xl-4 col-md-6 mb-4">
+        <div class="card border-left-success shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-success text-uppercase mb-1">Total Catalog Value</div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">$@ViewBag.TotalValue</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-dollar-sign fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-        .glow-text:hover {
-            transform: scale(1.05);
-        }
-
-    .fancy-subtext {
-        font-size: 1.3rem;
-        color: #ff9800;
-        text-shadow: 0 0 5px #ffcc80;
-        line-height: 1.8;
-    }
-
-    .emoji-sparkle {
-        font-size: 1.5rem;
-        display: inline-block;
-        animation: custom-sparkle 1.5s infinite alternate;
-    }
-
-    @@keyframes custom-sparkle {
-        0% {
-            opacity: 0.5;
-            transform: scale(1);
-        }
-
-        100% {
-            opacity: 1;
-            transform: scale(1.1);
-        }
-    }
-
-    @@media (max-width: 600px) {
-        .glow-text {
-            font-size: 2rem;
-        }
-
-        .fancy-subtext {
-            font-size: 1rem;
-        }
-    }
-</style>
-
-<div class="dashboard-center">
-    <div class="text-center animate__animated animate__fadeIn">
-
-        <h1 class="glow-text mt-4">
-            👟 Juan Admin Panel 👟
-        </h1>
-
-        <p class="fancy-subtext mt-3">
-            <span class="emoji-sparkle">🔥</span>
-            Rule the world of fashion!
-            <span class="emoji-sparkle">🔥</span>
-            <br>
-
-            Manage your shoes, track orders and grow your
-            footwear business like a boss!
-            <br>
-
-            <strong>Walk in style. Lead with confidence.</strong>
-        </p>
-
+    <!-- Средняя цена товара -->
+    <div class="col-xl-4 col-md-6 mb-4">
+        <div class="card border-left-info shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-info text-uppercase mb-1">Average Price</div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">$@ViewBag.AveragePrice</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-tag fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </div>

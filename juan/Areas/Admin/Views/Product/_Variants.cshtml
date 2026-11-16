@@ -1,0 +1,37 @@
+﻿@using juan.Models
+@model Product
+
+<section class="card shadow mb-4">
+    <div class="card-body">
+        <h2 class="h5 mb-3">Rəng və ölçü variantları</h2>
+        @if (TempData["VariantError"] is string error)
+        {
+            <p class="alert alert-danger">@error</p>
+        }
+        @foreach (var variant in Model.Variants.OrderBy(item => item.Color).ThenBy(item => item.Size))
+        {
+            <div class="d-flex flex-wrap align-items-center mb-3">
+                <form asp-action="SaveVariant" method="post" class="form-inline mr-2">
+                    <input type="hidden" name="productId" value="@Model.Id" />
+                    <input type="hidden" name="variantId" value="@variant.Id" />
+                    <input type="text" name="color" value="@variant.Color" maxlength="80" class="form-control mr-2" aria-label="Rəng" required />
+                    <input type="text" name="size" value="@variant.Size" maxlength="40" class="form-control mr-2" aria-label="Ölçü" required />
+                    <input type="number" name="stock" value="@variant.Stock" min="0" class="form-control mr-2" aria-label="Stok" required />
+                    <button type="submit" class="btn btn-secondary">Saxla</button>
+                </form>
+                <form asp-action="DeleteVariant" method="post">
+                    <input type="hidden" name="productId" value="@Model.Id" />
+                    <input type="hidden" name="variantId" value="@variant.Id" />
+                    <button type="submit" class="btn btn-outline-danger">Sil</button>
+                </form>
+            </div>
+        }
+        <form asp-action="SaveVariant" method="post" class="form-inline">
+            <input type="hidden" name="productId" value="@Model.Id" />
+            <input type="text" name="color" maxlength="80" class="form-control mr-2" placeholder="Rəng" aria-label="Rəng" required />
+            <input type="text" name="size" maxlength="40" class="form-control mr-2" placeholder="Ölçü" aria-label="Ölçü" required />
+            <input type="number" name="stock" min="0" class="form-control mr-2" placeholder="Stok" aria-label="Stok" required />
+            <button type="submit" class="btn btn-primary">Variant əlavə et</button>
+        </form>
+    </div>
+</section>

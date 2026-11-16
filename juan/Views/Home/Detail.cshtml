@@ -1,0 +1,151 @@
+@model Product
+@{
+    ViewData["Title"] = Model.Name;
+    var price = "$" + Model.Price.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture);
+    var variants = Model.Variants.OrderBy(variant => variant.Color).ThenBy(variant => variant.Size).ToList();
+    var selected = variants.Find(variant => variant.Id == (ViewData["SelectedVariant"] as int?) && variant.Stock > 0);
+    var hasStock = variants.Count == 0 || variants.Any(variant => variant.Stock > 0);
+}
+
+@section Styles {
+    <link href="~/css/product-detail.css" rel="stylesheet" asp-append-version="true" />
+}
+
+<main class="detail-page">
+    <div class="container">
+        <nav aria-label="Breadcrumb" class="detail-breadcrumb">
+            <ol>
+                <li><a asp-controller="Home" asp-action="Index">Home</a></li>
+                <li><a asp-controller="Shop" asp-action="Index">Shop</a></li>
+                <li aria-current="page">@Model.Name</li>
+            </ol>
+        </nav>
+
+        @if (TempData["DetailCartAdded"] is true)
+        {
+            <div class="detail-notice" role="status">
+                <span><i class="fa fa-check-circle" aria-hidden="true"></i> Məhsul səbətə əlavə edildi.</span>
+                <a asp-controller="Cart" asp-action="Index">Səbətə bax <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+            </div>
+        }
+        @if (TempData["OrderSuccess"] is string orderSuccess)
+        {
+            <p class="alert alert-success">@orderSuccess</p>
+        }
+        @if (TempData["OrderEmailWarning"] is string orderWarning)
+        {
+            <p class="alert alert-warning">@orderWarning</p>
+        }
+
+        <div class="detail-grid">
+            <div class="detail-media">
+                <div class="detail-image-placeholder" role="img" aria-label="Məhsul şəkli mövcud deyil">
+                    <i class="fa fa-picture-o" aria-hidden="true"></i>
+                </div>
+                @if (!string.IsNullOrWhiteSpace(Model.ImageUrl))
+                {
+                    <img src="@Url.Content(Model.ImageUrl)" alt="@Model.Name" data-detail-image />
+                }
+            </div>
+            <div class="detail-info">
+                <h1>@Model.Name</h1>
+                <p class="detail-price">@price</p>
+                @if (!string.IsNullOrWhiteSpace(Model.Description))
+                {
+                    <p class="detail-description">@Model.Description</p>
+                }
+
+                <form asp-controller="Cart" asp-action="Add" method="post" data-detail-form>
+                    <input type="hidden" name="productId" value="@Model.Id" />
+                    <input type="hidden" name="fromDetail" value="true" />
+                    @if (variants.Count > 0)
+                    {
+                        <div data-detail-fallback>
+                            <label for="detail-variant">Rəng və ölçü</label>
+                            <select id="detail-variant" name="variantId" data-native-select class="form-control" required>
+                                <option value="">Seçin</option>
+                                @foreach (var variant in variants)
+                                {
+                                    <option value="@variant.Id" data-color="@variant.Color" data-size="@variant.Size" data-stock="@variant.Stock"
+                                            selected="@(selected?.Id == variant.Id)" disabled="@(variant.Stock == 0)">
+                                        @variant.Color / @variant.Size (@variant.Stock ədəd)
+                                    </option>
+                                }
+                            </select>
+                        </div>
+                        <div class="detail-options" data-detail-options hidden>
+                            <fieldset>
+                                <legend>Rəng</legend>
+                                <div class="detail-choices">
+                                    @foreach (var group in variants.GroupBy(variant => variant.Color))
+                                    {
+                                        <button type="button" class="detail-choice" data-detail-color="@group.Key"
+                                                disabled="@(!group.Any(variant => variant.Stock > 0))" aria-pressed="false">@group.Key</button>
+                                    }
+                                </div>
+                            </fieldset>
+                            <fieldset>
+                                <legend>Ölçü</legend>
+                                <div class="detail-choices">
+                                    @foreach (var size in variants.Select(variant => variant.Size).Distinct().OrderBy(size => size))
+                                    {
+                                        <button type="button" class="detail-choice" data-detail-size="@size" disabled aria-pressed="false">@size</button>
+                                    }
+                                </div>
+                            </fieldset>
+                        </div>
+                    }
+
+                    <p class="detail-stock" data-detail-stock role="status">@(variants.Count == 0 ? "Mövcuddur" : hasStock ? "Rəng və ölçü seçin." : "Stokda yoxdur.")</p>
+                    <div class="detail-actions">
+                        <div>
+                            <label for="detail-quantity">Miqdar</label>
+                            <div class="detail-quantity">
+                                <button type="button" data-detail-step="-1" aria-label="Miqdarı azalt" hidden>−</button>
+                                <input id="detail-quantity" type="number" name="quantity" min="1" value="1" required />
+                                <button type="button" data-detail-step="1" aria-label="Miqdarı artır" hidden>+</button>
+                            </div>
+                        </div>
+                        <button class="detail-add" type="submit" data-detail-add disabled="@(!hasStock)">
+                            <i class="ion-bag" aria-hidden="true"></i> Add to Cart
+                        </button>
+                    </div>
+                </form>
+
+                <details class="detail-quick-order">
+                    <summary>Quick Order / Оформить заказ</summary>
+                    <form asp-controller="Home" asp-action="PlaceOrder" method="post">
+                        <input type="hidden" name="productId" value="@Model.Id" />
+                        <div class="row">
+                            <div class="col-md-4 form-group mb-2">
+                                <label>Quantity</label>
+                                <input type="number" name="quantity" value="1" min="1" class="form-control" required />
+                            </div>
+                            <div class="col-md-8 form-group mb-2">
+                                <label>Your Name</label>
+                                <input type="text" name="customerName" placeholder="Иван Иванов" class="form-control" required />
+                            </div>
+                            <div class="col-md-6 form-group mb-2">
+                                <label>Email</label>
+                                <input type="email" name="customerEmail" placeholder="client@example.com" class="form-control" required />
+                            </div>
+                            <div class="col-md-6 form-group mb-2">
+                                <label>Phone</label>
+                                <input type="text" name="phone" placeholder="+994 50 123 45 67" class="form-control" required />
+                            </div>
+                            <div class="col-12 form-group mb-3">
+                                <label>Delivery Address</label>
+                                <input type="text" name="address" placeholder="г. Баку, ул. Низами 15" class="form-control" required />
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-default">Place Order ($@Model.Price)</button>
+                    </form>
+                </details>
+            </div>
+        </div>
+    </div>
+</main>
+
+@section Scripts {
+    <script src="~/js/product-detail.js" asp-append-version="true"></script>
+}
