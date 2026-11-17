@@ -1,1 +1,34 @@
-﻿ 
+﻿@model juan.ViewModels.RegisterViewModel
+@{
+    ViewData["Title"] = "Qeydiyyat";
+}
+
+<div class="container" style="max-width: 450px; margin-top: 80px; margin-bottom: 80px;">
+    <div class="card shadow p-4">
+        <h3 class="text-center mb-4">Hesab yarat</h3>
+        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+        <form asp-action="Register" method="post">
+            @Html.AntiForgeryToken()
+            <div class="form-group mb-3">
+                <label asp-for="Email">Email</label>
+                <input asp-for="Email" type="email" class="form-control" autocomplete="email" required />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-4">
+                <label asp-for="Password">Şifrə (ən azı 6 simvol, böyük hərf və rəqəm)</label>
+                <input asp-for="Password" type="password" class="form-control" autocomplete="new-password" required />
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Qeydiyyatdan keç</button>
+        </form>
+
+        <div class="text-center mt-3">
+            <small>Artıq hesabınız var? <a asp-action="Login">Daxil olun</a></small>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
