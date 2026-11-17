@@ -1,5 +1,4 @@
 ﻿using juan.Data;
-using juan.Data;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;

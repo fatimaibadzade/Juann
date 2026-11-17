@@ -1,4 +1,4 @@
-﻿namespace juan.Security;
+namespace juan.Security;
 
 public static class AdminAuthenticationDefaults
 {

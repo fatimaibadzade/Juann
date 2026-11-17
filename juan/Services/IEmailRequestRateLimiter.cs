@@ -1,4 +1,4 @@
-﻿namespace juan.Services;
+namespace juan.Services;
 
 public interface IEmailRequestRateLimiter
 {

@@ -1,0 +1,50 @@
+﻿@model juan.Models.Slider
+@{
+    ViewData["Title"] = "Add New Slider";
+}
+
+<div class="d-sm-flex align-items-center justify-content-between mb-4">
+    <h1 class="h3 mb-0 text-gray-800">Add New Slider</h1>
+    <a asp-area="Admin" asp-controller="Slider" asp-action="Index" class="btn btn-warning shadow-sm">
+        Back to List
+    </a>
+</div>
+
+<div class="card shadow mb-4">
+    <div class="card-body">
+        <form asp-area="Admin" asp-controller="Slider" asp-action="Create" method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="form-group">
+                <label asp-for="Subtitle">Subtitle (məs: Top Selling!)</label>
+                <input asp-for="Subtitle" class="form-control" placeholder="Top Selling!" />
+                <span asp-validation-for="Subtitle" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Title">Title (məs: New Collection)</label>
+                <input asp-for="Title" class="form-control" placeholder="New Collection" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Description">Description</label>
+                <textarea asp-for="Description" class="form-control" rows="3" placeholder="Qısa təsvir..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ButtonText">Button Text</label>
+                <input asp-for="ButtonText" class="form-control" value="SHOP NOW" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ImageFile">Slider Image</label>
+                <input asp-for="ImageFile" type="file" accept="image/*" class="form-control-file" />
+                <span asp-validation-for="ImageFile" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Slider</button>
+        </form>
+    </div>
+</div>

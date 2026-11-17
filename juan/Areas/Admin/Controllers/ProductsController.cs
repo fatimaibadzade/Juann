@@ -1,7 +1,5 @@
 ﻿using juan.Data;
 using juan.Models;
-using juan.Data;
-using juan.Models;
 using juan.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;

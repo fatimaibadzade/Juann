@@ -1,7 +1,6 @@
-﻿using juan.Services;
+﻿using Microsoft.EntityFrameworkCore;
 using juan.Data;
 using juan.Models;
-using Microsoft.EntityFrameworkCore;
 
 namespace juan.Services
 {

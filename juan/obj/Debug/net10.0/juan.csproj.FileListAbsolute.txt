@@ -2045,7 +2045,7 @@ C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\g2138ykaws-{0}-gk
 C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\j5hw636i6a-{0}-jkr59enbf0-jkr59enbf0.gz
 C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\71hiy2sbhn-{0}-l5o0ocrnlv-l5o0ocrnlv.gz
 C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\06hpcfr1e2-{0}-warlrp88ms-warlrp88ms.gz
-C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\guqiwwtgjt-{0}-kb6gd3mlbf-kb6gd3mlbf.gz
 C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\v0i8u6awgc-{0}-7z501usnty-7z501usnty.gz
 C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\9385r6rlcu-{0}-lefxoqwgo5-lefxoqwgo5.gz
 C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\b5vop6eus8-{0}-odg88na5in-odg88na5in.gz
+C:\Users\Elina\Desktop\Juann\juan\obj\Debug\net10.0\compressed\guqiwwtgjt-{0}-yblgw5xu60-yblgw5xu60.gz

@@ -1,5 +1,4 @@
-﻿using juan.Models;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 
 namespace juan.Models
 {

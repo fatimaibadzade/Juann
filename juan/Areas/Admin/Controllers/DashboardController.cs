@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore;
 namespace juan.Areas.Admin.Controllers
 {
     [Area("Admin")]
-    [Authorize(AuthenticationSchemes = juan.Security.AdminAuthenticationDefaults.Scheme, Roles = "Admin")]
+    [Authorize(AuthenticationSchemes = Security.AdminAuthenticationDefaults.Scheme, Roles = "Admin")]
     public class DashboardController : Controller
     {
         private readonly AppDbContext _context;

@@ -9,6 +9,84 @@
 
 @section Styles {
     <link href="~/css/product-detail.css" rel="stylesheet" asp-append-version="true" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Современные шрифты */
+        .detail-page {
+            font-family: 'Plus Jakarta Sans', sans-serif !important;
+        }
+
+        .detail-info h1 {
+            font-family: 'Playfair Display', serif !important;
+            font-weight: 700 !important;
+            letter-spacing: -0.02em;
+            color: #e3a51e !important;
+        }
+
+        .detail-price {
+            font-family: 'Playfair Display', serif !important;
+            font-weight: 600 !important;
+            font-size: 2rem !important;
+            color: #e3a51e !important;
+        }
+
+        /* Мягкая пастельно-розовая палитра для страницы товара */
+        .detail-description,
+        .detail-stock {
+            color: #e3a51e !important;
+        }
+
+        .detail-info legend,
+        .detail-info label,
+        .detail-quick-order summary {
+            color: #e3a51e !important;
+            font-weight: 600 !important;
+        }
+
+        .detail-choice:not([disabled]) {
+            border-color: #e3a51e !important;
+            color: #e3a51e !important;
+            font-weight: 500 !important;
+        }
+
+            .detail-choice[aria-pressed="true"],
+            .detail-choice:not([disabled]):hover {
+                background-color: #fff0f6 !important;
+                border-color: #e3a51e !important;
+                color: #e3a51e !important;
+            }
+
+        .detail-quantity {
+            border-color: #e3a51e !important;
+        }
+
+            .detail-quantity button,
+            .detail-quantity input {
+                color: #e3a51e !important;
+            }
+
+        .detail-add:not([disabled]),
+        .detail-quick-order .btn-default {
+            background-color: #e3a51e !important;
+            border-color: #e3a51e !important;
+            color: #ffffff !important;
+            font-weight: 600 !important;
+            letter-spacing: 0.03em;
+        }
+
+            .detail-add:not([disabled]):hover,
+            .detail-quick-order .btn-default:hover {
+                background-color: #e3a51e !important;
+                border-color: #e3a51e !important;
+            }
+
+        .detail-breadcrumb a,
+        .detail-breadcrumb li[aria-current="page"] {
+            color: #e3a51e !important;
+        }
+    </style>
 }
 
 <main class="detail-page">
@@ -80,7 +158,9 @@
                                     @foreach (var group in variants.GroupBy(variant => variant.Color))
                                     {
                                         <button type="button" class="detail-choice" data-detail-color="@group.Key"
-                                                disabled="@(!group.Any(variant => variant.Stock > 0))" aria-pressed="false">@group.Key</button>
+                                                disabled="@(!group.Any(variant => variant.Stock > 0))" aria-pressed="false">
+                                            @group.Key
+                                        </button>
                                     }
                                 </div>
                             </fieldset>

@@ -1,12 +1,1686 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Elina\\Desktop\\Juann\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\wwwroot\\css\\product-detail.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\wwwroot\\css\\product-detail.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\wwwroot\\css\\vendor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\wwwroot\\css\\vendor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\wwwroot\\css\\shop.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\wwwroot\\css\\shop.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\wwwroot\\css\\plugins.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\wwwroot\\css\\plugins.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\wwwroot\\css\\cart.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\wwwroot\\css\\cart.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\_servicepolicypartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\_servicepolicypartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\_productpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\_productpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\_minicart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\_minicart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\_cartproductaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\_cartproductaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shared\\_cartfeedback.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shared\\_cartfeedback.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\slider\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\slider\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\product\\_variants.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\product\\_variants.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\order\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\order\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\models\\userwithrolesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\models\\userwithrolesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\viewmodels\\shopcatalogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\viewmodels\\shopcatalogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\viewmodels\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\viewmodels\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\viewmodels\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\viewmodels\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\home\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\home\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\home\\blogdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\home\\blogdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\account\\myaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\account\\myaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\account\\resendconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\account\\resendconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\wwwroot\\admin\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\wwwroot\\admin\\css\\sb-admin-2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\migrations\\20261117184045_fixmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\migrations\\20261117184045_fixmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\homeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\homeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\security\\adminauthenticationdefaults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\security\\adminauthenticationdefaults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\shopservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\shopservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\ishopservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\ishopservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\ihomeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\ihomeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\iemailrequestratelimiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\iemailrequestratelimiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\iaccountemailqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\iaccountemailqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\emailrequestratelimiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\emailrequestratelimiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\accountlinkbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\accountlinkbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\accountemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\accountemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\services\\accountemailqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\services\\accountemailqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\variant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\variant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\subscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\subscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|c:\\users\\elina\\desktop\\juann\\juan\\data\\cartmodelconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C439889F-80F2-E66C-BE4A-C1EEFED87650}|juan\\juan.csproj|solutionrelative:juan\\data\\cartmodelconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "plugins.css",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\plugins.css",
+              "RelativeDocumentMoniker": "juan\\wwwroot\\css\\plugins.css",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\plugins.css",
+              "RelativeToolTip": "juan\\wwwroot\\css\\plugins.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T19:14:17.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "product-detail.css",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\product-detail.css",
+              "RelativeDocumentMoniker": "juan\\wwwroot\\css\\product-detail.css",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\product-detail.css",
+              "RelativeToolTip": "juan\\wwwroot\\css\\product-detail.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T19:11:29.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "cart.css",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\cart.css",
+              "RelativeDocumentMoniker": "juan\\wwwroot\\css\\cart.css",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\cart.css",
+              "RelativeToolTip": "juan\\wwwroot\\css\\cart.css",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAHgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T19:08:07.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T19:08:01.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "shop.css",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\shop.css",
+              "RelativeDocumentMoniker": "juan\\wwwroot\\css\\shop.css",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\shop.css",
+              "RelativeToolTip": "juan\\wwwroot\\css\\shop.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T18:51:41.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "juan\\wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "juan\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAACMBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T18:51:42.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "vendor.css",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\vendor.css",
+              "RelativeDocumentMoniker": "juan\\wwwroot\\css\\vendor.css",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\css\\vendor.css",
+              "RelativeToolTip": "juan\\wwwroot\\css\\vendor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T18:51:43.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\Detail.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Home\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\Detail.cshtml",
+              "RelativeToolTip": "juan\\Views\\Home\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:08:28.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ProductPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_ProductPartial.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\_ProductPartial.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_ProductPartial.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\_ProductPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:57:07.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_MiniCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_MiniCart.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\_MiniCart.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_MiniCart.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\_MiniCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:57:06.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:57:05.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ServicePolicyPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_ServicePolicyPartial.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\_ServicePolicyPartial.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_ServicePolicyPartial.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\_ServicePolicyPartial.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:57:09.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:57:10.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_CartProductAction.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_CartProductAction.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\_CartProductAction.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_CartProductAction.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\_CartProductAction.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:57:04.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_CartFeedback.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_CartFeedback.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shared\\_CartFeedback.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shared\\_CartFeedback.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shared\\_CartFeedback.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:10:10.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "juan\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:10:19.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "juan\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:10:41.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\appsettings.json",
+              "RelativeDocumentMoniker": "juan\\appsettings.json",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\appsettings.json",
+              "RelativeToolTip": "juan\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-17T18:10:54.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "juan\\Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "juan\\Controllers\\ShopController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:56:27.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "juan\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "juan\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:56:23.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CardController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\CardController.cs",
+              "RelativeDocumentMoniker": "juan\\Controllers\\CardController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\CardController.cs",
+              "RelativeToolTip": "juan\\Controllers\\CardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:56:17.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "juan\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "juan\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:56:15.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:55:28.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:55:39.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:55:11.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:54:52.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Slider\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:54:51.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:54:25.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:54:19.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:54:14.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:54:09.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Variants.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\_Variants.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Product\\_Variants.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Product\\_Variants.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Product\\_Variants.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:53:51.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:53:40.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Order\\Detail.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Order\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Order\\Detail.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Order\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:53:30.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:53:21.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:53:11.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:53:08.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:53:00.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:52:41.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserWithRolesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Models\\UserWithRolesViewModel.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Models\\UserWithRolesViewModel.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Models\\UserWithRolesViewModel.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Models\\UserWithRolesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:52:28.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:51:59.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:51:28.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:51:43.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:51:38.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:51:35.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:50:01.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "juan\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "juan\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:51:30.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ShopCatalogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\ViewModels\\ShopCatalogViewModel.cs",
+              "RelativeDocumentMoniker": "juan\\ViewModels\\ShopCatalogViewModel.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\ViewModels\\ShopCatalogViewModel.cs",
+              "RelativeToolTip": "juan\\ViewModels\\ShopCatalogViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:05:42.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\ViewModels\\CartViewModel.cs",
+              "RelativeDocumentMoniker": "juan\\ViewModels\\CartViewModel.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\ViewModels\\CartViewModel.cs",
+              "RelativeToolTip": "juan\\ViewModels\\CartViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:05:24.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\ViewModels\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "juan\\ViewModels\\AccountViewModels.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\ViewModels\\AccountViewModels.cs",
+              "RelativeToolTip": "juan\\ViewModels\\AccountViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:04:59.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "juan\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:56:56.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "juan\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:08:03.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BlogDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\BlogDetails.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Home\\BlogDetails.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\BlogDetails.cshtml",
+              "RelativeToolTip": "juan\\Views\\Home\\BlogDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0BAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:08:17.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Home\\ProductDetails.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\ProductDetails.cshtml",
+              "RelativeToolTip": "juan\\Views\\Home\\ProductDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:09:12.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "juan\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:06:20.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "juan\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:06:46.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "juan\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:08:47.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "MyAccount.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\MyAccount.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Account\\MyAccount.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\MyAccount.cshtml",
+              "RelativeToolTip": "juan\\Views\\Account\\MyAccount.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:07:45.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ResendConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\ResendConfirmation.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Account\\ResendConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\ResendConfirmation.cshtml",
+              "RelativeToolTip": "juan\\Views\\Account\\ResendConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:07:52.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "juan\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:06:56.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "sb-admin-2.css",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\admin\\css\\sb-admin-2.css",
+              "RelativeDocumentMoniker": "juan\\wwwroot\\admin\\css\\sb-admin-2.css",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\wwwroot\\admin\\css\\sb-admin-2.css",
+              "RelativeToolTip": "juan\\wwwroot\\admin\\css\\sb-admin-2.css",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAkBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T18:51:49.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "juan\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "juan\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:49:07.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "20261117184045_FixModels.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Migrations\\20261117184045_FixModels.cs",
+              "RelativeDocumentMoniker": "juan\\Migrations\\20261117184045_FixModels.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Migrations\\20261117184045_FixModels.cs",
+              "RelativeToolTip": "juan\\Migrations\\20261117184045_FixModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:40:45.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "juan\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "juan\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:56:38.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "juan\\Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Data\\SeedData.cs",
+              "RelativeToolTip": "juan\\Data\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:56:48.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\EmailService.cs",
+              "RelativeToolTip": "juan\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:19.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Program.cs",
+              "RelativeDocumentMoniker": "juan\\Program.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Program.cs",
+              "RelativeToolTip": "juan\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwCEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:12:09.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "HomeService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\HomeService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\HomeService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\HomeService.cs",
+              "RelativeToolTip": "juan\\Services\\HomeService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIAwwBIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:30.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Slider.cs",
+              "RelativeToolTip": "juan\\Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:55.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "AdminAuthenticationDefaults.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Security\\AdminAuthenticationDefaults.cs",
+              "RelativeDocumentMoniker": "juan\\Security\\AdminAuthenticationDefaults.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Security\\AdminAuthenticationDefaults.cs",
+              "RelativeToolTip": "juan\\Security\\AdminAuthenticationDefaults.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:59:50.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "juan\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:10:47.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "juan\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "juan\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T18:07:12.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ShopService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\ShopService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\ShopService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\ShopService.cs",
+              "RelativeToolTip": "juan\\Services\\ShopService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:04:24.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IShopService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IShopService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\IShopService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IShopService.cs",
+              "RelativeToolTip": "juan\\Services\\IShopService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:04:18.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "IHomeService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IHomeService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\IHomeService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IHomeService.cs",
+              "RelativeToolTip": "juan\\Services\\IHomeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:04:03.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IEmailService.cs",
+              "RelativeToolTip": "juan\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:04:04.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IEmailRequestRateLimiter.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IEmailRequestRateLimiter.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\IEmailRequestRateLimiter.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IEmailRequestRateLimiter.cs",
+              "RelativeToolTip": "juan\\Services\\IEmailRequestRateLimiter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:56.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "juan\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:51.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\ICartService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\ICartService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\ICartService.cs",
+              "RelativeToolTip": "juan\\Services\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:45.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "IAccountEmailQueue.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IAccountEmailQueue.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\IAccountEmailQueue.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\IAccountEmailQueue.cs",
+              "RelativeToolTip": "juan\\Services\\IAccountEmailQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:42.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\EmailSettings.cs",
+              "RelativeToolTip": "juan\\Services\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:24.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "EmailRequestRateLimiter.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\EmailRequestRateLimiter.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\EmailRequestRateLimiter.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\EmailRequestRateLimiter.cs",
+              "RelativeToolTip": "juan\\Services\\EmailRequestRateLimiter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:14.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\CategoryService.cs",
+              "RelativeToolTip": "juan\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:03:05.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\CartService.cs",
+              "RelativeToolTip": "juan\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:02:06.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "AccountLinkBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\AccountLinkBuilder.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\AccountLinkBuilder.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\AccountLinkBuilder.cs",
+              "RelativeToolTip": "juan\\Services\\AccountLinkBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:02:02.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "AccountEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\AccountEmailSender.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\AccountEmailSender.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\AccountEmailSender.cs",
+              "RelativeToolTip": "juan\\Services\\AccountEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:01:57.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "AccountEmailQueue.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\AccountEmailQueue.cs",
+              "RelativeDocumentMoniker": "juan\\Services\\AccountEmailQueue.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Services\\AccountEmailQueue.cs",
+              "RelativeToolTip": "juan\\Services\\AccountEmailQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:01:49.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Variant.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Variant.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\Variant.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Variant.cs",
+              "RelativeToolTip": "juan\\Models\\Variant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:59:18.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Subscriber.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Subscriber.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\Subscriber.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Subscriber.cs",
+              "RelativeToolTip": "juan\\Models\\Subscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:59:07.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Product.cs",
+              "RelativeToolTip": "juan\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:49.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\OrderItem.cs",
+              "RelativeToolTip": "juan\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:42.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Order.cs",
+              "RelativeToolTip": "juan\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:35.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\HomeViewModel.cs",
+              "RelativeToolTip": "juan\\Models\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:28.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "juan\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:19.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Category.cs",
+              "RelativeToolTip": "juan\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:09.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\CartItem.cs",
+              "RelativeToolTip": "juan\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:58:03.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "juan\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Models\\Cart.cs",
+              "RelativeToolTip": "juan\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:57:57.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "CartModelConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Data\\CartModelConfiguration.cs",
+              "RelativeDocumentMoniker": "juan\\Data\\CartModelConfiguration.cs",
+              "ToolTip": "C:\\Users\\Elina\\Desktop\\Juann\\juan\\Data\\CartModelConfiguration.cs",
+              "RelativeToolTip": "juan\\Data\\CartModelConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:56:41.17Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

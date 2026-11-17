@@ -1,7 +1,6 @@
-﻿using juan.Services;
+using Microsoft.EntityFrameworkCore;
 using juan.Data;
 using juan.Models;
-using Microsoft.EntityFrameworkCore;
 
 namespace juan.Services
 {
@@ -17,10 +16,12 @@ namespace juan.Services
         public async Task<HomeViewModel> GetHomeViewModelAsync()
         {
             var products = await _context.Products.AsNoTracking().Include(product => product.Variants).ToListAsync();
+            var sliders = await _context.Sliders.AsNoTracking().ToListAsync();
 
             return new HomeViewModel
             {
-                Products = products
+                Products = products,
+                Sliders = sliders
             };
         }
 

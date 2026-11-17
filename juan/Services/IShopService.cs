@@ -1,4 +1,4 @@
-﻿using juan.ViewModels;
+using juan.ViewModels;
 
 namespace juan.Services;
 

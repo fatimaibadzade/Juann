@@ -1,4 +1,4 @@
-﻿@inject juan.Services.ICartService CartService
+@inject juan.Services.ICartService CartService
 @{
     var cart = ViewData.Model as juan.ViewModels.CartViewModel ?? await CartService.GetAsync(Context.RequestAborted);
 }
@@ -13,8 +13,8 @@
     <title>Juan - Shoes Store HTML Template</title>
     <!--=== Favicon ===-->
     <link rel="shortcut icon"
-          href="~/img/favicon.ico"
-          type="image/x-icon" />
+               href="~/img/favicon.ico"
+               type="image/x-icon" />
     <!--=== All Plugins CSS ===-->
     <link href="~/css/plugins.css" rel="stylesheet" />
     <!--=== All Vendor CSS ===-->
@@ -30,6 +30,98 @@
       <script src="//oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
       <script src="//oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
     <![endif]-->
+    <style>
+        /* Красивое модальное окно поиска вместо прозрачной линии */
+        .offcanvas-search-wrapper .offcanvas-search-inner {
+            background-color: rgba(45, 25, 35, 0.45) !important;
+            backdrop-filter: blur(5px);
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+        }
+
+        .offcanvas-search-wrapper .offcanvas-search-box {
+            background: #ffffff !important;
+            padding: 36px 40px !important;
+            border-radius: 22px !important;
+            box-shadow: 0 20px 50px rgba(232, 121, 164, 0.28) !important;
+            border: 1px solid #ffd6e7 !important;
+            max-width: 680px !important;
+            width: 92% !important;
+            margin: 0 auto !important;
+        }
+
+        .offcanvas-search-wrapper .custom-search-row {
+            display: flex !important;
+            align-items: center !important;
+            gap: 12px !important;
+            width: 100% !important;
+        }
+
+        .offcanvas-search-wrapper #customSearchInput {
+            background: #fff7fa !important;
+            border: 1.5px solid #f7b8d0 !important;
+            border-radius: 50px !important;
+            padding: 14px 24px !important;
+            height: 52px !important;
+            color: #4a353e !important;
+            font-size: 16px !important;
+            font-style: normal !important;
+            flex: 1 !important;
+            transition: all 0.25s ease !important;
+        }
+
+            .offcanvas-search-wrapper #customSearchInput::placeholder {
+                color: #c98aa3 !important;
+                font-style: normal !important;
+            }
+
+            .offcanvas-search-wrapper #customSearchInput:focus {
+                border-color: #f291b5 !important;
+                background: #ffffff !important;
+                box-shadow: 0 0 0 4px rgba(242, 145, 181, 0.18) !important;
+                outline: none !important;
+            }
+
+        .offcanvas-search-wrapper #customSearchBtn {
+            background: #f291b5 !important;
+            color: #ffffff !important;
+            border: none !important;
+            border-radius: 50px !important;
+            padding: 0 28px !important;
+            height: 52px !important;
+            font-size: 15px !important;
+            font-weight: 600 !important;
+            cursor: pointer !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+            white-space: nowrap !important;
+            transition: background 0.25s ease !important;
+        }
+
+            .offcanvas-search-wrapper #customSearchBtn:hover {
+                background: #e879a4 !important;
+            }
+
+        .offcanvas-search-wrapper .offcanvas-close {
+            background: #ffffff !important;
+            color: #e879a4 !important;
+            border-radius: 50% !important;
+            width: 44px !important;
+            height: 44px !important;
+            line-height: 44px !important;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) !important;
+            top: 28px !important;
+            right: 32px !important;
+            transition: transform 0.2s ease, background 0.2s ease !important;
+        }
+
+            .offcanvas-search-wrapper .offcanvas-close:hover {
+                background: #fff0f6 !important;
+                transform: rotate(90deg) !important;
+            }
+    </style>
 </head>
 
 <body>
@@ -161,7 +253,7 @@
                                                         <a href="#">column 04</a>
                                                         <ul>
                                                             <li>
-                                                                <a href="my-account.html">my-account</a>
+                                                                <a asp-area="" asp-controller="Account" asp-action="MyAccount">my-account</a>
                                                             </li>
                                                             <li>
                                                                 <a asp-area="" asp-controller="Account" asp-action="Login">login</a>
@@ -301,7 +393,7 @@
                                                     <li><a asp-area="" asp-controller="Account" asp-action="Login">login</a></li>
                                                     <li><a asp-area="" asp-controller="Account" asp-action="Register">register</a></li>
                                                 }
-                                                <li><a href="my-account.html">my account</a></li>
+                                                <li><a asp-area="" asp-controller="Account" asp-action="MyAccount">my account</a></li>
                                             </ul>
                                         </li>
                                         <li>
@@ -623,10 +715,10 @@
             </div>
             <div class="container">
                 <div class="offcanvas-search-box">
-                    <div class="d-flex bdr-bottom w-100">
-                        <input id="customSearchInput" type="text" value="@Context.Request.Query["query"]" placeholder="Search entire storage here..." />
-                        <button id="customSearchBtn" type="button" style="background:none;border:none;color:#fff;cursor:pointer;">
-                            <i class="ion-ios-search-strong"></i>search
+                    <div class="custom-search-row">
+                        <input id="customSearchInput" type="text" value="@Context.Request.Query["query"]" placeholder="Search shoes, sneakers, collections..." />
+                        <button id="customSearchBtn" type="button">
+                            <i class="ion-ios-search-strong"></i> Search
                         </button>
                     </div>
                 </div>
@@ -651,32 +743,32 @@
     <script src="~/js/active.js"></script>
     <script src="~/js/cart.js" asp-append-version="true"></script>
     <script>
-            (function () {
-                var input = document.getElementById('customSearchInput');
-                var btn = document.getElementById('customSearchBtn');
-                function goSearch() {
-                    var q = input ? input.value.trim() : '';
-                    window.location.href = '/Shop/Search?query=' + encodeURIComponent(q);
-                }
-                if (btn) {
-                    btn.addEventListener('click', function (e) {
+        (function () {
+            var input = document.getElementById('customSearchInput');
+            var btn = document.getElementById('customSearchBtn');
+            function goSearch() {
+                var q = input ? input.value.trim() : '';
+                window.location.href = '/Shop/Search?query=' + encodeURIComponent(q);
+            }
+            if (btn) {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    goSearch();
+                });
+            }
+            if (input) {
+                input.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.keyCode === 13) {
                         e.preventDefault();
                         e.stopPropagation();
                         goSearch();
-                    });
-                }
-                if (input) {
-                    input.addEventListener('keydown', function (e) {
-                        if (e.key === 'Enter' || e.keyCode === 13) {
-                            e.preventDefault();
-                            e.stopPropagation();
-                            goSearch();
-                        }
-                    });
-                }
-            })();
+                    }
+                });
+            }
+        })();
     </script>
-
+   
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 

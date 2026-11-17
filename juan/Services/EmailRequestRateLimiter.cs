@@ -1,7 +1,6 @@
-﻿using juan.Services;
-using Microsoft.Extensions.Caching.Memory;
 using System.Security.Cryptography;
 using System.Text;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace juan.Services;
 

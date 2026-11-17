@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using juan.Models;
+using System.ComponentModel.DataAnnotations;
 
 namespace juan.ViewModels;
 
@@ -61,4 +62,33 @@ public sealed class ResetPasswordViewModel
     [DataType(DataType.Password)]
     [Compare(nameof(NewPassword), ErrorMessage = "Şifrələr uyğun gəlmir.")]
     public string ConfirmPassword { get; set; } = string.Empty;
+}
+
+public class MyAccountViewModel
+{
+    public string FirstName { get; set; } = string.Empty;
+    public string LastName { get; set; } = string.Empty;
+
+    [Required(ErrorMessage = "İstifadəçi adını daxil edin.")]
+    public string UserName { get; set; } = string.Empty;
+
+    [Required(ErrorMessage = "Email ünvanını daxil edin.")]
+    [EmailAddress(ErrorMessage = "Düzgün email ünvanı daxil edin.")]
+    public string Email { get; set; } = string.Empty;
+
+    public string PhoneNumber { get; set; } = string.Empty;
+    public string Address { get; set; } = string.Empty;
+
+    [DataType(DataType.Password)]
+    public string? CurrentPassword { get; set; }
+
+    [MinLength(6, ErrorMessage = "Şifrə ən azı 6 simvol olmalıdır.")]
+    [DataType(DataType.Password)]
+    public string? NewPassword { get; set; }
+
+    [Compare(nameof(NewPassword), ErrorMessage = "Yeni şifrələr uyğun gəlmir.")]
+    [DataType(DataType.Password)]
+    public string? ConfirmNewPassword { get; set; }
+
+    public List<Order> Orders { get; set; } = new();
 }

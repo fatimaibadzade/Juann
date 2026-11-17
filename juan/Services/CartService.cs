@@ -1,13 +1,11 @@
-﻿using juan.Services;
-using juan.Data;
-using juan.Models;
-using juan.ViewModels;
-using Microsoft.AspNetCore.Cors.Infrastructure;
-using Microsoft.Data.SqlClient;
-using Microsoft.EntityFrameworkCore;
 using System.Data;
 using System.Security.Claims;
 using System.Text.Json;
+using juan.Data;
+using juan.Models;
+using juan.ViewModels;
+using Microsoft.Data.SqlClient;
+using Microsoft.EntityFrameworkCore;
 
 namespace juan.Services;
 

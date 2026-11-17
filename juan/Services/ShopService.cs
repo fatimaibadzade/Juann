@@ -1,4 +1,4 @@
-﻿using juan.Data;
+using juan.Data;
 using juan.Models;
 using juan.ViewModels;
 using Microsoft.EntityFrameworkCore;
@@ -36,9 +36,7 @@ public sealed class ShopService(AppDbContext context) : IShopService
         if (normalizedSearch is not null)
         {
             var term = normalizedSearch.ToLower();
-            facetQuery = facetQuery.Where(p =>
-                p.Name.ToLower().Contains(term) ||
-                p.Description.ToLower().Contains(term));
+            facetQuery = facetQuery.Where(p => p.Name.ToLower().Contains(term));
         }
 
         if (invalidPriceRange || minPrice > MaximumStoredPrice || maxPrice < -MaximumStoredPrice)

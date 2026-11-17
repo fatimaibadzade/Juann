@@ -17,7 +17,7 @@ namespace juan.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.15")
+                .HasAnnotation("ProductVersion", "10.0.14")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -220,7 +220,7 @@ namespace juan.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
-            modelBuilder.Entity("juan.Models.Cart", b =>
+            modelBuilder.Entity("juanapp.Models.Cart", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -246,7 +246,7 @@ namespace juan.Migrations
                     b.ToTable("Carts");
                 });
 
-            modelBuilder.Entity("juan.Models.CartItem", b =>
+            modelBuilder.Entity("juanapp.Models.CartItem", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -279,7 +279,7 @@ namespace juan.Migrations
                         });
                 });
 
-            modelBuilder.Entity("juan.Models.Category", b =>
+            modelBuilder.Entity("juanapp.Models.Category", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -296,7 +296,7 @@ namespace juan.Migrations
                     b.ToTable("Categories");
                 });
 
-            modelBuilder.Entity("juan.Models.Order", b =>
+            modelBuilder.Entity("juanapp.Models.Order", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -335,7 +335,7 @@ namespace juan.Migrations
                     b.ToTable("Orders");
                 });
 
-            modelBuilder.Entity("juan.Models.OrderItem", b =>
+            modelBuilder.Entity("juanapp.Models.OrderItem", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -364,7 +364,7 @@ namespace juan.Migrations
                     b.ToTable("OrderItems");
                 });
 
-            modelBuilder.Entity("juan.Models.Product", b =>
+            modelBuilder.Entity("juanapp.Models.Product", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -397,7 +397,40 @@ namespace juan.Migrations
                     b.ToTable("Products");
                 });
 
-            modelBuilder.Entity("juan.Models.Subscriber", b =>
+            modelBuilder.Entity("juanapp.Models.Slider", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("ButtonText")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ImageUrl")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Subtitle")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Sliders");
+                });
+
+            modelBuilder.Entity("juanapp.Models.Subscriber", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -417,7 +450,7 @@ namespace juan.Migrations
                     b.ToTable("Subscribers");
                 });
 
-            modelBuilder.Entity("juan.Models.Variant", b =>
+            modelBuilder.Entity("juanapp.Models.Variant", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -503,7 +536,7 @@ namespace juan.Migrations
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("juan.Models.Cart", b =>
+            modelBuilder.Entity("juanapp.Models.Cart", b =>
                 {
                     b.HasOne("Microsoft.AspNetCore.Identity.IdentityUser", "User")
                         .WithMany()
@@ -514,21 +547,21 @@ namespace juan.Migrations
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("juan.Models.CartItem", b =>
+            modelBuilder.Entity("juanapp.Models.CartItem", b =>
                 {
-                    b.HasOne("juan.Models.Cart", null)
+                    b.HasOne("juanapp.Models.Cart", null)
                         .WithMany("Items")
                         .HasForeignKey("CartId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("juan.Models.Product", "Product")
+                    b.HasOne("juanapp.Models.Product", "Product")
                         .WithMany()
                         .HasForeignKey("ProductId")
                         .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
-                    b.HasOne("juan.Models.Variant", "Variant")
+                    b.HasOne("juanapp.Models.Variant", "Variant")
                         .WithMany()
                         .HasForeignKey("ProductId", "VariantId")
                         .HasPrincipalKey("ProductId", "Id")
@@ -539,15 +572,15 @@ namespace juan.Migrations
                     b.Navigation("Variant");
                 });
 
-            modelBuilder.Entity("juan.Models.OrderItem", b =>
+            modelBuilder.Entity("juanapp.Models.OrderItem", b =>
                 {
-                    b.HasOne("juan.Models.Order", "Order")
+                    b.HasOne("juanapp.Models.Order", "Order")
                         .WithMany("OrderItems")
                         .HasForeignKey("OrderId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("juan.Models.Product", "Product")
+                    b.HasOne("juanapp.Models.Product", "Product")
                         .WithMany()
                         .HasForeignKey("ProductId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -558,40 +591,40 @@ namespace juan.Migrations
                     b.Navigation("Product");
                 });
 
-            modelBuilder.Entity("juan.Models.Product", b =>
+            modelBuilder.Entity("juanapp.Models.Product", b =>
                 {
-                    b.HasOne("juan.Models.Category", "Category")
+                    b.HasOne("juanapp.Models.Category", "Category")
                         .WithMany("Products")
                         .HasForeignKey("CategoryId");
 
                     b.Navigation("Category");
                 });
 
-            modelBuilder.Entity("juan.Models.Variant", b =>
+            modelBuilder.Entity("juanapp.Models.Variant", b =>
                 {
-                    b.HasOne("juan.Models.Product", null)
+                    b.HasOne("juanapp.Models.Product", null)
                         .WithMany("Variants")
                         .HasForeignKey("ProductId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("juan.Models.Cart", b =>
+            modelBuilder.Entity("juanapp.Models.Cart", b =>
                 {
                     b.Navigation("Items");
                 });
 
-            modelBuilder.Entity("juan.Models.Category", b =>
+            modelBuilder.Entity("juanapp.Models.Category", b =>
                 {
                     b.Navigation("Products");
                 });
 
-            modelBuilder.Entity("juan.Models.Order", b =>
+            modelBuilder.Entity("juanapp.Models.Order", b =>
                 {
                     b.Navigation("OrderItems");
                 });
 
-            modelBuilder.Entity("juan.Models.Product", b =>
+            modelBuilder.Entity("juanapp.Models.Product", b =>
                 {
                     b.Navigation("Variants");
                 });

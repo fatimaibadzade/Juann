@@ -1,10 +1,8 @@
-﻿using juan.Services;
 using MailKit;
 using MailKit.Net.Smtp;
 using MailKit.Security;
 using Microsoft.Extensions.Options;
 using MimeKit;
-using System.Net.Mail;
 
 namespace juan.Services;
 
@@ -37,7 +35,7 @@ public class EmailService : IEmailService
             message.Subject = subject;
             message.Body = new BodyBuilder { HtmlBody = body ?? string.Empty }.ToMessageBody();
 
-            using var client = new MailKit.Net.Smtp.SmtpClient();
+            using var client = new SmtpClient();
             await client.ConnectAsync(_settings.Host.Trim(), _settings.Port, secureSocketOptions);
 
             var username = _settings.Username.Trim();

@@ -1,4 +1,92 @@
-﻿@page
-@model juan.Areas.Admin.Views.User.IndexModel
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model List<juan.Areas.Admin.Models.UserWithRolesViewModel>
+
 @{
+    ViewData["Title"] = "Users";
 }
+
+<h2 class="mb-4">Users Management</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["Success"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["Error"]
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+}
+
+<div class="card shadow-sm border-0">
+    <div class="card-body">
+        <table class="table table-hover align-middle">
+            <thead class="thead-light">
+                <tr>
+                    <th>Email / Username</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    var isAdmin = item.Roles.Contains("Admin");
+                    var isBlocked = item.User.LockoutEnd.HasValue && item.User.LockoutEnd.Value > DateTimeOffset.UtcNow;
+
+                    <tr>
+                        <td><strong>@item.User.Email</strong></td>
+                        <td>
+                            <span class="badge @(isAdmin ? "badge-danger" : "badge-primary") text-white px-2 py-1">
+                                @(string.Join(", ", item.Roles))
+                            </span>
+                        </td>
+                        <td>
+                            @if (isBlocked)
+                            {
+                                <span class="badge badge-dark text-white px-2 py-1">Blocked</span>
+                            }
+                            else
+                            {
+                                <span class="badge badge-success text-white px-2 py-1">Active</span>
+                            }
+                        </td>
+                        <td>
+                            @if (!isAdmin)
+                            {
+                                <div class="d-flex flex-wrap" style="gap: 6px;">
+                                    <form asp-area="Admin" asp-controller="User" asp-action="ToggleBlock" asp-route-id="@item.User.Id" method="post" class="d-inline">
+                                        <button type="submit" class="btn btn-sm @(isBlocked ? "btn-success" : "btn-warning")">
+                                            @(isBlocked ? "Unblock" : "Block")
+                                        </button>
+                                    </form>
+
+                                    <form asp-area="Admin" asp-controller="User" asp-action="Delete" asp-route-id="@item.User.Id" method="post" class="d-inline"
+                                          onsubmit="return confirm('Bu istifadəçini silmək istədiyinizə əminsiniz?');">
+                                        <button type="submit" class="btn btn-sm btn-danger">
+                                            Delete
+                                        </button>
+                                    </form>
+                                </div>
+                            }
+                            else
+                            {
+                                <span class="text-muted small">Protected Admin</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

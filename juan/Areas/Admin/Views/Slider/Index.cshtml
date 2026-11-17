@@ -1,0 +1,66 @@
+﻿@model List<juan.Models.Slider>
+@{
+    ViewData["Title"] = "Sliders";
+}
+
+<div class="d-sm-flex align-items-center justify-content-between mb-4">
+    <h1 class="h3 mb-0 text-gray-800">Sliders</h1>
+    <a asp-area="Admin" asp-controller="Slider" asp-action="Create" class="btn btn-primary shadow-sm">
+        <i class="fas fa-plus fa-sm text-white-50"></i> + Add New Slider
+    </a>
+</div>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+<div class="card shadow mb-4">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle" width="100%" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th style="width: 180px;">Image</th>
+                        <th>Subtitle</th>
+                        <th>Title</th>
+                        <th>Description</th>
+                        <th>Button</th>
+                        <th style="width: 110px;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <img src="~/@item.ImageUrl" alt="@item.Title" style="width: 160px; height: 80px; object-fit: cover; border-radius: 6px;" />
+                                </td>
+                                <td>@item.Subtitle</td>
+                                <td><strong>@item.Title</strong></td>
+                                <td>@item.Description</td>
+                                <td>@item.ButtonText</td>
+                                <td>
+                                    <form asp-area="Admin" asp-controller="Slider" asp-action="Delete" asp-route-id="@item.Id" method="post" onsubmit="return confirm('Bu slaydı silmək istədiyinizə əminsiniz?');">
+                                        @Html.AntiForgeryToken()
+                                        <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center text-muted py-4">
+                                Hələ heç bir slayd əlavə edilməyib. Yuxarıdakı <strong>+ Add New Slider</strong> düyməsinə klikləyin.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

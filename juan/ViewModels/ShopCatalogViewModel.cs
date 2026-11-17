@@ -1,5 +1,6 @@
 ﻿using juan.Models;
 
+
 namespace juan.ViewModels;
 
 public sealed class ShopCatalogViewModel

@@ -1,12 +1,9 @@
 ﻿using juan.Data;
-using juan.Data;
 using juan.Services;
 using juan.ViewModels;
-using Microsoft.AspNetCore.Cors.Infrastructure;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.WebUtilities;
-using Microsoft.EntityFrameworkCore;
 using System.Text;
 using System.Text.Encodings.Web;
 

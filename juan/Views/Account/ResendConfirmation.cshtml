@@ -1,0 +1,29 @@
+@model juan.ViewModels.ResendConfirmationViewModel
+@{
+    ViewData["Title"] = "Təsdiq emaili";
+}
+
+<div class="container" style="max-width: 450px; margin-top: 80px; margin-bottom: 80px;">
+    <div class="card shadow p-4">
+        <h3 class="text-center mb-4">Təsdiq emailini yenidən istə</h3>
+        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+        <form asp-action="ResendConfirmation" method="post">
+            @Html.AntiForgeryToken()
+            <div class="form-group mb-4">
+                <label asp-for="Email">Email ünvanınız</label>
+                <input asp-for="Email" type="email" class="form-control" autocomplete="email" required />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Təsdiq linkini istə</button>
+        </form>
+
+        <div class="text-center mt-3">
+            <small><a asp-action="Login">Girişə qayıt</a></small>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

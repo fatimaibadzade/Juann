@@ -1,6 +1,4 @@
-﻿using juan.Models;
-
-namespace juan.Models
+﻿namespace juan.Models
 {
     public class Category
     {

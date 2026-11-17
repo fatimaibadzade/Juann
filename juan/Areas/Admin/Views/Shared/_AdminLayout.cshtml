@@ -7,8 +7,150 @@
     <title>Juan Admin - @ViewData["Title"]</title>
 
     <link href="~/admin/vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link href="~/admin/css/sb-admin-2.min.css" rel="stylesheet" />
+    <style>
+            body {
+                font-family: 'Plus Jakarta Sans', sans-serif !important;
+            }
+
+            /* Нежно-розовая боковая панель (Sidebar) */
+            .sidebar.bg-gradient-primary,
+            .bg-gradient-primary {
+                background-color: #E3A51E !important;
+                background-image: linear-gradient(180deg, #E3A51E 10%, #ffcce0 100%) !important;
+            }
+
+            .sidebar-brand-text {
+                font-family: 'Playfair Display', serif !important;
+                letter-spacing: 0.04em;
+            }
+
+            .sidebar .nav-item .nav-link,
+            .sidebar .sidebar-brand {
+                color: #ffffff !important;
+            }
+
+            /* 1. Основные кнопки (+ Add New Product) и бейджи Member */
+            .btn-primary,
+            .badge-primary {
+                background-color: #E3A51E !important;
+                border-color: #E3A51E !important;
+                color: #ffffff !important;
+                font-weight: 600 !important;
+            }
+
+                .btn-primary:hover,
+                .btn-primary:focus,
+                .btn-primary:active {
+                    background-color: #E3A51E !important;
+                    border-color: #E3A51E !important;
+                    color: #ffffff !important;
+                }
+
+            /* 2. Кнопки Edit, Block, Details и статус Pending — мягкий пудрово-лепестковый */
+            .btn-warning,
+            .btn-info,
+            .badge-warning,
+            .badge-info {
+                background-color: #ffe4ef !important;
+                border: 1px solid #E3A51E !important;
+                color: #E3A51E !important;
+                font-weight: 600 !important;
+            }
+
+                .btn-warning:hover,
+                .btn-info:hover {
+                    background-color: #E3A51E !important;
+                    border-color: #E3A51E !important;
+                    color: #E3A51E !important;
+                }
+
+            /* 3. Кнопки Delete и статус Admin — нежная пыльная роза */
+            .btn-danger,
+            .badge-danger {
+                background-color: #E3A51E !important;
+                border-color: #E3A51E !important;
+                color: #ffffff !important;
+                font-weight: 600 !important;
+            }
+
+                .btn-danger:hover {
+                    background-color: #E3A51E !important;
+                    border-color: #E3A51E !important;
+                    color: #ffffff !important;
+                }
+
+            /* 4. Статус Active и второстепенные акценты — светло-персиково-розовый */
+            .btn-success,
+            .badge-success {
+                background-color: #E3A51E !important;
+                border-color: #E3A51E !important;
+                color: #ffffff !important;
+                font-weight: 600 !important;
+            }
+
+            /* Полоски и заголовки трёх карточек на Dashboard */
+            .border-left-primary {
+                border-left: 0.25rem solid #E3A51E !important;
+            }
+
+            .text-primary {
+                color: #E3A51E !important;
+            }
+
+            .border-left-success {
+                border-left: 0.25rem solid #E3A51E !important;
+            }
+
+            .text-success {
+                color: #E3A51E !important;
+            }
+
+            .border-left-info {
+                border-left: 0.25rem solid #E3A51E !important;
+            }
+
+            .text-info {
+                color: #E3A51E !important;
+            }
+
+            /* Ссылки и пагинация */
+            a {
+                color: #E3A51E !important;
+            }
+
+                a.btn {
+                    color: inherit !important;
+                }
+
+                a.btn-primary,
+                a.btn-danger,
+                a.btn-success {
+                    color: #ffffff !important;
+                }
+
+                a.btn-warning,
+                a.btn-info {
+                    color: #E3A51E !important;
+                }
+
+            /* Мягкий розовый оттенок фона рабочей области */
+            #content-wrapper {
+                background-color: #fff9fb !important;
+            }
+
+            .page-item.active .page-link {
+                background-color: #E3A51E !important;
+                border-color: #E3A51E !important;
+                color: #ffffff !important;
+            }
+
+            .form-control:focus {
+                border-color: #E3A51E !important;
+                box-shadow: 0 0 0 0.2rem rgba(242, 145, 181, 0.25) !important;
+            }
+    </style>
 </head>
 <body id="page-top">
     <div id="wrapper">
@@ -44,6 +186,13 @@
                 <a class="nav-link" asp-area="Admin" asp-controller="Category" asp-action="Index">
                     <i class="fas fa-fw fa-tags"></i>
                     <span>Categories</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-area="Admin" asp-controller="Slider" asp-action="Index">
+                    <i class="fas fa-fw fa-images"></i>
+                    <span>Sliders</span>
                 </a>
             </li>
 
